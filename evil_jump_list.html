@@ -2,10 +2,10 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org8cf37ae">触发 jump 的命令</a></li>
-<li><a href="#org5baf55a">操作跳转列表</a></li>
-<li><a href="#org067f920">跳转列表的管理</a></li>
-<li><a href="#org32bd82a">示例应用场景</a></li>
+<li><a href="#org5c6bb15">触发 jump 的命令</a></li>
+<li><a href="#org1432c1a">操作跳转列表</a></li>
+<li><a href="#orgbc3d8f4">跳转列表的管理</a></li>
+<li><a href="#org0d69436">示例应用场景</a></li>
 </ul>
 </div>
 </div>
@@ -15,9 +15,9 @@
 回之前的位置，类似于浏览器的历史记录。
 </p>
 
-<div id="outline-container-org8cf37ae" class="outline-2">
-<h2 id="org8cf37ae">触发 jump 的命令</h2>
-<div class="outline-text-2" id="text-org8cf37ae">
+<div id="outline-container-org5c6bb15" class="outline-2">
+<h2 id="org5c6bb15">触发 jump 的命令</h2>
+<div class="outline-text-2" id="text-org5c6bb15">
 <p>
 距离限定的 motion ，比如：字符移动、单词移动、行内移动，这些近都不会触发 jump 。其
 它可能移动到远距离的 motion 则会触发 jump 。
@@ -25,21 +25,21 @@
 </div>
 </div>
 
-<div id="outline-container-org5baf55a" class="outline-2">
-<h2 id="org5baf55a">操作跳转列表</h2>
-<div class="outline-text-2" id="text-org5baf55a">
+<div id="outline-container-org1432c1a" class="outline-2">
+<h2 id="org1432c1a">操作跳转列表</h2>
+<div class="outline-text-2" id="text-org1432c1a">
 <ul class="org-ul">
 <li>查看跳转列表：使用 <code>:jumps</code> 命令，或者快捷键 <code>SPC s j</code> ，显示跳转历史，选择位置
 即可跳转。</li>
-<li>向前跳转： <code>&lt;C-o&gt;</code> （按时间顺序返回较早的位置）。</li>
-<li>向后跳转： <code>&lt;C-i&gt;</code> （返回较新的位置）。</li>
+<li>向后跳转： <code>&lt;C-o&gt;</code> （按时间顺序返回较早的位置）。</li>
+<li>向前跳转： <code>&lt;C-i&gt;</code> （返回较新的位置）。</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org067f920" class="outline-2">
-<h2 id="org067f920">跳转列表的管理</h2>
-<div class="outline-text-2" id="text-org067f920">
+<div id="outline-container-orgbc3d8f4" class="outline-2">
+<h2 id="orgbc3d8f4">跳转列表的管理</h2>
+<div class="outline-text-2" id="text-orgbc3d8f4">
 <ul class="org-ul">
 <li>每个窗口有独立的跳转列表。</li>
 <li>跳转列表在会话间 <b>不</b> 持久化。</li>
@@ -48,9 +48,9 @@
 </div>
 </div>
 
-<div id="outline-container-org32bd82a" class="outline-2">
-<h2 id="org32bd82a">示例应用场景</h2>
-<div class="outline-text-2" id="text-org32bd82a">
+<div id="outline-container-org0d69436" class="outline-2">
+<h2 id="org0d69436">示例应用场景</h2>
+<div class="outline-text-2" id="text-org0d69436">
 <ul class="org-ul">
 <li>代码导航：结合 <code>gd</code> 和 <code>&lt;C-o&gt;</code> ，在函数定义和调用间快速切换。</li>
 <li>文件浏览：切换文件后，使用 <code>&lt;C-o&gt;</code> 返回原文件。</li>
