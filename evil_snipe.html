@@ -2,13 +2,13 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org29a974e">移动光标： normal / visual mode</a>
+<li><a href="#org7c432f3">移动光标： normal / visual mode</a>
 <ul>
-<li><a href="#org4ad3958">首次移动</a></li>
-<li><a href="#org0a5ba0c">连续移动</a></li>
+<li><a href="#orge5ab21f">首次移动</a></li>
+<li><a href="#org8cba757">连续移动</a></li>
 </ul>
 </li>
-<li><a href="#orgddc2d46">作为 operator 的 text range： normal mode</a></li>
+<li><a href="#orgcee1dd3">作为 operator 的 text range： normal mode</a></li>
 </ul>
 </div>
 </div>
@@ -16,13 +16,13 @@
 比 search 更方便的光标移动，默认限制在当前行，但可配置为跨行。
 </p>
 
-<div id="outline-container-org29a974e" class="outline-2">
-<h2 id="org29a974e">移动光标： normal / visual mode</h2>
-<div class="outline-text-2" id="text-org29a974e">
+<div id="outline-container-org7c432f3" class="outline-2">
+<h2 id="org7c432f3">移动光标： normal / visual mode</h2>
+<div class="outline-text-2" id="text-org7c432f3">
 </div>
-<div id="outline-container-org4ad3958" class="outline-3">
-<h3 id="org4ad3958">首次移动</h3>
-<div class="outline-text-3" id="text-org4ad3958">
+<div id="outline-container-orge5ab21f" class="outline-3">
+<h3 id="orge5ab21f">首次移动</h3>
+<div class="outline-text-3" id="text-orge5ab21f">
 <ul class="org-ul">
 <li><code>f</code> / <code>F</code> : 再输入一个字符，则向前 / 向后搜索该字符，并移动光标到目标位置，即
 inclusive 方式。</li>
@@ -31,9 +31,9 @@ inclusive 方式。</li>
 </ul>
 </div>
 </div>
-<div id="outline-container-org0a5ba0c" class="outline-3">
-<h3 id="org0a5ba0c">连续移动</h3>
-<div class="outline-text-3" id="text-org0a5ba0c">
+<div id="outline-container-org8cba757" class="outline-3">
+<h3 id="org8cba757">连续移动</h3>
+<div class="outline-text-3" id="text-org8cba757">
 <ul class="org-ul">
 <li>继续输入： <code>f</code> / <code>F</code> / <code>t</code> / <code>T</code> / <code>s</code> / <code>S</code>, 直接输入这些字符就可以了，无需再输入关键词。</li>
 <li>也可以输入： <code>;</code> / <code>,</code> 进行同向/反向搜索</li>
@@ -42,9 +42,9 @@ inclusive 方式。</li>
 </div>
 </div>
 
-<div id="outline-container-orgddc2d46" class="outline-2">
-<h2 id="orgddc2d46">作为 operator 的 <a href="evil_text_range.html#ID-ca6d17cf-4596-4c49-ac4b-46c278215625">text range</a>： normal mode</h2>
-<div class="outline-text-2" id="text-orgddc2d46">
+<div id="outline-container-orgcee1dd3" class="outline-2">
+<h2 id="orgcee1dd3">作为 operator 的 <a href="evil_text_range.html#ID-ca6d17cf-4596-4c49-ac4b-46c278215625">text range</a>： normal mode</h2>
+<div class="outline-text-2" id="text-orgcee1dd3">
 <ul class="org-ul">
 <li><code>f</code> / <code>F</code> / <code>t</code> / <code>T</code> 行为和移动光标一样。</li>
 <li><code>z</code> / <code>Z</code> / <code>x</code> / <code>X</code> 行为和 <code>f</code> / <code>F</code> / <code>t</code> / <code>T</code> 一一对应，但关键词是两个字符。</li>
