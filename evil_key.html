@@ -1,0 +1,110 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4200691">字母命令</a></li>
+<li><a href="#orgb004d00">符号命令</a></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org4200691" class="outline-2">
+<h2 id="org4200691">字母命令</h2>
+<div class="outline-text-2" id="text-org4200691">
+<ul class="org-ul">
+<li><code>a</code> : 在光标后插入文本</li>
+<li><code>A</code> : 在行尾插入文本</li>
+<li><code>b</code> : 光标移到上一个单词开头</li>
+<li><code>B</code> : 光标移到上一个 WORD 开头</li>
+<li><code>c</code> : 删除 <a href="evil_text_range.html#ID-ca6d17cf-4596-4c49-ac4b-46c278215625">text range</a> 并进入插入模式</li>
+<li><code>cc</code> : 删除整行并进入插入模式</li>
+<li><code>C</code> : 删除从光标到行尾并进入插入模式</li>
+<li><code>d</code> : 删除 <a href="evil_text_range.html#ID-ca6d17cf-4596-4c49-ac4b-46c278215625">text range</a></li>
+<li><code>dd</code> : 删除整行</li>
+<li><code>D</code> : 删除从光标到行尾</li>
+<li><code>e</code> : 光标移到单词末尾</li>
+<li><code>E</code> : 光标移到 WORD 末尾</li>
+<li><code>f</code> : 移动到本行下一个指定字符（如 <code>fx</code> 移到下一个 <code>x</code> ）</li>
+<li><code>F</code> : 移动到本行上一个指定字符</li>
+<li><code>g</code> : 扩展命令前缀（如 <code>gg</code> 跳到文件开头）</li>
+<li><code>G</code> : 跳到文件末行</li>
+<li><code>h</code> : 光标左移</li>
+<li><code>H</code> : 光标移到屏幕顶行</li>
+<li><code>i</code> : 在光标前插入文本</li>
+<li><code>I</code> : 在行首插入文本</li>
+<li><code>j</code> : 光标下移</li>
+<li><code>J</code> : 合并下一行到当前行</li>
+<li><code>k</code> : 光标上移</li>
+<li><code>K</code> : 查找光标下单词的帮助</li>
+<li><code>l</code> : 光标右移</li>
+<li><code>L</code> : 光标移到屏幕底行</li>
+<li><code>m</code> : 设置标记（如 <code>ma</code> 设置标记 <code>a</code> ）</li>
+<li><code>M</code> : 光标移到屏幕中间行</li>
+<li><code>n</code> : 重复上一次搜索</li>
+<li><code>N</code> : 反向重复上一次搜索</li>
+<li><code>o</code> : 在下方插入新行并进入插入模式</li>
+<li><code>O</code> : 在上方插入新行并进入插入模式</li>
+<li><code>p</code> : 在光标后粘贴</li>
+<li><code>P</code> : 在光标前粘贴</li>
+<li><code>q</code> : 录制宏（如 <code>qa</code> 录制到寄存器 <code>a</code> ）</li>
+<li><code>Q</code> : 执行最后录制的键盘宏（ vim ：进入 Ex 模式）</li>
+<li><code>r</code> : 替换光标下字符</li>
+<li><code>R</code> : 进入替换模式</li>
+<li><code>s</code> : <a href="evil_snipe.html#ID-ec040920-c0c0-4cff-9651-34d64de30293"><code>t</code> 但是双字符</a>（ vim ：删除光标下字符并进入插入模式，可以用 <code>xi/cl</code> 代替）</li>
+<li><code>S</code> : <a href="evil_snipe.html#ID-ec040920-c0c0-4cff-9651-34d64de30293"><code>T</code> 但是双字符</a>（ vim ：删除整行并进入插入模式，同 <code>cc</code> ）</li>
+<li><code>t</code> : 移动到本行下一个指定字符前（如 <code>tx</code> 移到下一个 <code>x</code> 前）</li>
+<li><code>T</code> : 移动到本行上一个指定字符后</li>
+<li><code>u</code> : 撤销</li>
+<li><code>U</code> : 无（ vim ：恢复当前行到上次保存状态）</li>
+<li><code>v</code> : 进入字符可视模式</li>
+<li><code>V</code> : 进入行可视模式</li>
+<li><code>w</code> : 光标移到下一个单词开头</li>
+<li><code>W</code> : 光标移到下一个 WORD 开头</li>
+<li><code>x</code> : 删除光标下字符</li>
+<li><code>X</code> : 删除光标前字符</li>
+<li><code>y</code> : 复制（如 <code>yw</code> 复制单词）</li>
+<li><code>yy</code> : 复制整行</li>
+<li><code>Y</code> : 复制到行尾（ vim：复制整行 ）</li>
+<li><code>z</code> : 调整窗口或折叠（如 <code>zz</code> 居中光标行）</li>
+<li><code>Z</code> : 与 <code>Q</code> 或 <code>ZZ</code> 相关，需上下文（如 <code>ZZ</code> 保存并退出）</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgb004d00" class="outline-2">
+<h2 id="orgb004d00">符号命令</h2>
+<div class="outline-text-2" id="text-orgb004d00">
+<ul class="org-ul">
+<li><code>`</code> : 跳转到标记位置（如 <code>`a</code> 跳到标记 <code>a</code> ）</li>
+<li><code>'</code> : 跳转到标记所在行首（如 <code>'a</code> 跳到标记 <code>a</code> 行首）</li>
+<li><code>"</code> : 指定寄存器（如 <code>"ay</code> 复制到寄存器 <code>a</code> ）</li>
+<li><code>#</code> : 反向搜索光标下单词</li>
+<li><code>$</code> : 光标移到行尾</li>
+<li><code>%</code> : 跳转到匹配的括号或文件百分比位置</li>
+<li><code>&amp;</code> : 重复上一次替换</li>
+<li><code>*</code> : 搜索光标下单词</li>
+<li><code>(</code> : 光标移到上一个句子开头</li>
+<li><code>)</code> : 光标移到下一个句子开头</li>
+<li><code>+</code> : 光标移到下一行行首</li>
+<li><code>-</code> : 光标移到上一行行首</li>
+<li><code>/</code> : 开始向前搜索</li>
+<li><code>?</code> : 开始向后搜索</li>
+<li><code>@</code> : 执行宏（如 <code>@a</code> 执行寄存器 <code>a</code> 的宏）</li>
+<li><code>[</code> : 光标移到上一个块开头（如 <code>[{</code> 跳到上一个 <code>{</code> ）</li>
+<li><code>]</code> : 光标移到下一个块开头（如 <code>]}</code> 跳到下一个 <code>}</code> ）</li>
+<li><code>{</code> : 光标移到上一个段落开头</li>
+<li><code>}</code> : 光标移到下一个段落开头</li>
+<li><code>&lt;</code> : 减少缩进</li>
+<li><code>&gt;</code> : 增加缩进</li>
+<li><code>=</code> : 自动调整缩进</li>
+<li><code>^</code> : 光标移到行首非空白字符</li>
+<li><code>_</code> : 光标移到行首（同 <code>^</code> ，但可配合数字）</li>
+<li><code>|</code> : 光标移到指定列</li>
+<li><code>,</code> : 重复上一次 <code>f</code>, <code>F</code>, <code>t</code> 或 <code>T</code> （反向）</li>
+<li><code>;</code> : 重复上一次 <code>f</code>, <code>F</code>, <code>t</code> 或 <code>T</code> （同向）</li>
+<li><code>.</code> : 重复上一次编辑</li>
+<li><code>:</code> : 进入命令行模式</li>
+<li><code>!</code> : 执行外部命令（如 <code>:!ls</code> 运行 <code>ls</code> ）</li>
+</ul>
+</div>
+</div>

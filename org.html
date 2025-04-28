@@ -1,0 +1,101 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9ddd17d">必会快捷键</a></li>
+<li><a href="#org0519530">插图和附件</a>
+<ul>
+<li><a href="#orge33befe">来源</a></li>
+<li><a href="#org038f425">插入方式</a></li>
+<li><a href="#orgb3550be">预览</a></li>
+<li><a href="#org2a0630a">文件保存位置</a></li>
+</ul>
+</li>
+<li><a href="#org1d992bd">自动补全</a></li>
+</ul>
+</div>
+</div>
+<p>
+<b>Org 格式</b> ：一种结构化的笔记标记格式，类似 Markdown，但功能更强大，是 <a href="emacs.html#ID-ad0f5d5f-ecb2-4b81-8109-2724e0f6d3f7">Emacs</a> 的主
+ 导文档格式。在使用 <a href="org_roam.html#ID-dfed4e95-0e23-4f3a-91b3-ac75614cb0d4">Org-roam</a> 和 <a href="org_noter.html#ID-c4bb51dd-c3ef-40cf-8d9b-16e62fb912f7">Org-noter</a> 时，文件格式都是 Org （见：<a href="example.html#ID-922b84ee-3f44-470b-93ee-dea7e53edf34">示例文件</a>）。
+ 下文是 <a href="doom_emacs.html#ID-1ed30237-5cc3-4447-9017-1da724e978d8">Doom Emacs</a> 下的高效编辑方式。
+</p>
+
+<div id="outline-container-org9ddd17d" class="outline-2">
+<h2 id="org9ddd17d">必会快捷键</h2>
+<div class="outline-text-2" id="text-org9ddd17d">
+<ul class="org-ul">
+<li><code>C-Enter</code> ：创建与当前项目（章节，列表项等）同级的新项目</li>
+<li><code>tab</code> / <code>shift-tab</code> ：
+<ul class="org-ul">
+<li>insert mode ：（降低/提升）项目等级，当然也可以通过直接编辑标记来实现。
+若在表格中，则跳转列并自动对齐列。</li>
+<li>normal mode : <code>tab</code> 切换当前 section 展开 / 折叠。 <code>shift-tab</code> 切换 buffer 中所
+有的 section 展开 / 折叠。</li>
+</ul></li>
+<li><code>SPC n</code> ：笔记命令集合
+<ul class="org-ul">
+<li><code>SPC n l</code> ：在当前章节下创建可被链接的目标。</li>
+</ul></li>
+<li><code>SPC m</code> ： Org-mode 这个 <a href="emacs_mode.html#ID-4b368c6a-82f1-4403-9885-000fd20ccc35">major mode</a> 所定义的特有命令。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org0519530" class="outline-2">
+<h2 id="org0519530">插图和附件</h2>
+<div class="outline-text-2" id="text-org0519530">
+</div>
+<div id="outline-container-orge33befe" class="outline-3">
+<h3 id="orge33befe">来源</h3>
+<div class="outline-text-3" id="text-orge33befe">
+<ul class="org-ul">
+<li>剪贴板是图片内容，比如通过截屏自动保存在剪贴板。</li>
+<li>剪贴板是图片或者文件的网址（ url ）。</li>
+<li>在文件管理器（比如 MacOS 的 Finder ）中拷贝文件。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org038f425" class="outline-3">
+<h3 id="org038f425">插入方式</h3>
+<div class="outline-text-3" id="text-org038f425">
+<ul class="org-ul">
+<li>在 normal 模式下，按 <code>SPC m a p</code> ，从剪贴板插入。</li>
+<li>在 insert 模式下，按 <code>C-s-v</code> , MacOS 上即（ <code>Control-Command-v</code> ），从剪贴板插入。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-orgb3550be" class="outline-3">
+<h3 id="orgb3550be">预览</h3>
+<div class="outline-text-3" id="text-orgb3550be">
+<ul class="org-ul">
+<li>在插入的图片附件上，按 <code>ENTER</code> 切换显示。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org2a0630a" class="outline-3">
+<h3 id="org2a0630a">文件保存位置</h3>
+<div class="outline-text-3" id="text-org2a0630a">
+<p>
+<code>./.attach/id1/id2</code> ，其中 <code>id1</code>  是 Org 文件的 ID 的前两位， <code>id2</code> 是 ID 的其余部分。
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org1d992bd" class="outline-2">
+<h2 id="org1d992bd">自动补全</h2>
+<div class="outline-text-2" id="text-org1d992bd">
+<ul class="org-ul">
+<li><code>&lt;s TAB</code> ：补全 <code>src</code> block。</li>
+<li><code>&lt;q TAB</code> ：补全 <code>quote</code> block。</li>
+<li><code>&lt;c TAB</code> ：补全 <code>comment</code> block。</li>
+<li><code>&lt;e TAB</code> ：补全 <code>example</code> block。</li>
+<li><code>&lt;v TAB</code> ：补全 <code>verse</code> block。</li>
+</ul>
+
+<p>
+更多补全见： <code>M-x consult-yasnippet-visit-snippet-file</code> 。
+</p>
+</div>
+</div>

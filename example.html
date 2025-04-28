@@ -1,0 +1,214 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org39bf55d">欢迎使用 Org-mode</a>
+<ul>
+<li><a href="#orgcddbe49">基本格式化</a></li>
+<li><a href="#org176013a">列表</a>
+<ul>
+<li><a href="#org3db57e1">无序列表</a></li>
+<li><a href="#org6553ba7">有序列表</a></li>
+</ul>
+</li>
+<li><a href="#orgebce2f9">待办事项</a></li>
+<li><a href="#org0611753">表格</a></li>
+<li><a href="#orgfd13032">代码块</a></li>
+<li><a href="#org792e584">引用块</a></li>
+<li><a href="#org53ec563">链接</a></li>
+<li><a href="#org0bfb506">脚注</a></li>
+<li><a href="#org3feebe1">折叠抽屉</a></li>
+<li><a href="#org19f8938">导出设置</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org39bf55d" class="outline-2">
+<h2 id="org39bf55d">欢迎使用 Org-mode</h2>
+<div class="outline-text-2" id="text-org39bf55d">
+<p>
+Org-mode 是一个强大的 Emacs 模式，用于笔记、任务管理和文档编写。
+</p>
+</div>
+
+<div id="outline-container-orgcddbe49" class="outline-3">
+<h3 id="orgcddbe49">基本格式化</h3>
+<div class="outline-text-3" id="text-orgcddbe49">
+<p>
+这里是一些基本的文本格式化示例：
+</p>
+<ul class="org-ul">
+<li><b>粗体文本</b></li>
+<li><i>斜体文本</i></li>
+<li><span class="underline">下划线文本</span></li>
+<li><code>等宽字体</code></li>
+<li><code>代码样式</code></li>
+<li><del>删除线</del></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org176013a" class="outline-3">
+<h3 id="org176013a">列表</h3>
+<div class="outline-text-3" id="text-org176013a">
+</div>
+<div id="outline-container-org3db57e1" class="outline-4">
+<h4 id="org3db57e1">无序列表</h4>
+<div class="outline-text-4" id="text-org3db57e1">
+<ul class="org-ul">
+<li>项目 1</li>
+<li>项目 2
+<ul class="org-ul">
+<li>子项目 2.1</li>
+<li>子项目 2.2</li>
+</ul></li>
+<li>项目 3</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org6553ba7" class="outline-4">
+<h4 id="org6553ba7">有序列表</h4>
+<div class="outline-text-4" id="text-org6553ba7">
+<ol class="org-ol">
+<li>第一步</li>
+<li>第二步
+<ol class="org-ol">
+<li>子步骤 2.1</li>
+<li>子步骤 2.2</li>
+</ol></li>
+<li>第三步</li>
+</ol>
+</div>
+</div>
+</div>
+
+<div id="outline-container-orgebce2f9" class="outline-3">
+<h3 id="orgebce2f9">待办事项</h3>
+<div class="outline-text-3" id="text-orgebce2f9">
+<ul class="org-ul">
+<li class="off"><code>[&#xa0;]</code> 待完成的任务</li>
+<li class="on"><code>[X]</code> 已完成的任务</li>
+<li class="trans"><code>[-]</code> 部分完成的任务</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org0611753" class="outline-3">
+<h3 id="org0611753">表格</h3>
+<div class="outline-text-3" id="text-org0611753">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+
+
+<colgroup>
+<col  class="org-left" />
+
+<col  class="org-right" />
+
+<col  class="org-left" />
+</colgroup>
+<thead>
+<tr>
+<th scope="col" class="org-left">姓名</th>
+<th scope="col" class="org-right">年龄</th>
+<th scope="col" class="org-left">职业</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="org-left">张三</td>
+<td class="org-right">25</td>
+<td class="org-left">程序员</td>
+</tr>
+
+<tr>
+<td class="org-left">李四</td>
+<td class="org-right">30</td>
+<td class="org-left">设计师</td>
+</tr>
+
+<tr>
+<td class="org-left">王五</td>
+<td class="org-right">28</td>
+<td class="org-left">项目经理</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div id="outline-container-orgfd13032" class="outline-3">
+<h3 id="orgfd13032">代码块</h3>
+<div class="outline-text-3" id="text-orgfd13032">
+<p>
+以下是一个 Python 代码示例：
+</p>
+<div class="org-src-container">
+<pre class="src src-python">def hello_world():
+    print("Hello, Org-mode!")
+    return True
+
+hello_world()
+</pre>
+</div>
+</div>
+</div>
+
+<div id="outline-container-org792e584" class="outline-3">
+<h3 id="org792e584">引用块</h3>
+<div class="outline-text-3" id="text-org792e584">
+<blockquote>
+<p>
+这是一个引用块，用于引用一段文字或重要内容。
+Org-mode 真是太棒了！
+</p>
+</blockquote>
+</div>
+</div>
+
+<div id="outline-container-org53ec563" class="outline-3">
+<h3 id="org53ec563">链接</h3>
+<div class="outline-text-3" id="text-org53ec563">
+<p>
+链接：<a href="https://orgmode.org/">Org-mode 官方网站</a>
+</p>
+</div>
+</div>
+
+<div id="outline-container-org0bfb506" class="outline-3">
+<h3 id="org0bfb506">脚注</h3>
+<div class="outline-text-3" id="text-org0bfb506">
+<p>
+这是一个带有脚注的句子。<sup><a id="fnr.1" class="footref" href="#fn.1" role="doc-backlink">1</a></sup>
+</p>
+</div>
+</div>
+
+<div id="outline-container-org3feebe1" class="outline-3">
+<h3 id="org3feebe1">折叠抽屉</h3>
+<div class="outline-text-3" id="text-org3feebe1">
+<p>
+这是一个抽屉，可以用来存储额外信息。
+</p>
+</div>
+</div>
+
+<div id="outline-container-org19f8938" class="outline-3">
+<h3 id="org19f8938">导出设置</h3>
+<div class="outline-text-3" id="text-org19f8938">
+</div>
+</div>
+</div>
+<div id="footnotes">
+<h2 class="footnotes">Footnotes: </h2>
+<div id="text-footnotes">
+
+<div class="footdef"><sup><a id="fn.1" class="footnum" href="#fnr.1" role="doc-backlink">1</a></sup> <div class="footpara" role="doc-footnote"><p class="footpara">
+这是一个脚注的示例内容。
+</p></div></div>
+
+
+</div>
+</div>

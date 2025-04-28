@@ -1,0 +1,76 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org64c05ab">1. Mark 概述</a></li>
+<li><a href="#orgb813cfe">2. Mark 的类型</a></li>
+<li><a href="#orgd5d3d8e">3. 常用命令</a></li>
+<li><a href="#orgfad0bf2">4. 实际用途</a></li>
+<li><a href="#org30d380c">5. 注意事项</a></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org64c05ab" class="outline-2">
+<h2 id="org64c05ab">1. Mark 概述</h2>
+<div class="outline-text-2" id="text-org64c05ab">
+<p>
+<b>mark</b> 是用于标记文件中特定位置的工具，允许用户快速跳转到这些位置。
+每个 <b>mark</b> 由一个标识符（通常是字母）表示，可以在编辑过程中保存和调用。
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgb813cfe" class="outline-2">
+<h2 id="orgb813cfe">2. Mark 的类型</h2>
+<div class="outline-text-2" id="text-orgb813cfe">
+<ul class="org-ul">
+<li>普通标记 ：使用小写字母（ <code>a</code> 到 <code>z</code> ），仅在当前缓冲区有效。
+例如， <code>ma</code> 在光标位置设置标记 <code>a</code> 。</li>
+<li>全局标记 ：使用大写字母（ <code>A</code> 到 <code>Z</code> ），可在不同缓冲区之间使用。
+全局标记会记录文件路径和位置。</li>
+<li>特殊标记 ：Vim 自动设置的标记，例如：
+<ul class="org-ul">
+<li><code>'</code> 或 <code>`</code> ：上次跳转前的位置。</li>
+<li><code>.</code> ：上次修改的位置。</li>
+<li><code>^</code> ：上次插入模式离开时的位置。</li>
+</ul></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgd5d3d8e" class="outline-2">
+<h2 id="orgd5d3d8e">3. 常用命令</h2>
+<div class="outline-text-2" id="text-orgd5d3d8e">
+<ul class="org-ul">
+<li>设置标记： <code>ma</code> 在当前光标位置设置标记 <code>a</code> 。</li>
+<li>跳转到标记：
+<ul class="org-ul">
+<li><code>'a</code> ：跳转到标记 <code>a</code> 所在行的行首。</li>
+<li><code>`a</code> ：跳转到标记 <code>a</code> 的精确位置（行和列）。</li>
+</ul></li>
+<li>查看标记： <code>:marks</code> 显示所有标记及其位置。</li>
+<li>删除标记： <code>:delmarks a</code> 删除标记 <code>a</code> ，或 <code>:delmarks!</code> 删除所有小写标记。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgfad0bf2" class="outline-2">
+<h2 id="orgfad0bf2">4. 实际用途</h2>
+<div class="outline-text-2" id="text-orgfad0bf2">
+<ul class="org-ul">
+<li>快速导航：在长文件中设置标记（如 <code>ma</code> ），然后用 <code>'a</code> 或 <code>`a</code> 快速返回。</li>
+<li>多文件编辑：使用全局标记（如 <code>mA</code> ）在不同文件间跳转。</li>
+<li>临时定位：结合 <code>''</code> 或 <code>'.</code> 快速返回上次编辑点。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org30d380c" class="outline-2">
+<h2 id="org30d380c">5. 注意事项</h2>
+<div class="outline-text-2" id="text-org30d380c">
+<ul class="org-ul">
+<li>小写标记在关闭缓冲区后失效，大写标记会持久化。</li>
+</ul>
+</div>
+</div>

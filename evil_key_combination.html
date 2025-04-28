@@ -1,0 +1,76 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org8f1a6e2">Insert mode / Ex mode （ <code>:</code> 命令行）</a></li>
+<li><a href="#org091f8ad">Insert mode</a></li>
+<li><a href="#org2808c79">Ex mode （ <code>:</code> 命令行）</a></li>
+<li><a href="#org58ff293">Visual / Normal mode</a></li>
+<li><a href="#org857ab9a">Global mode</a></li>
+</ul>
+</div>
+</div>
+<p>
+Evil 组合键列表：
+</p>
+
+<div id="outline-container-org8f1a6e2" class="outline-2">
+<h2 id="org8f1a6e2">Insert mode / Ex mode （ <code>:</code> 命令行）</h2>
+<div class="outline-text-2" id="text-org8f1a6e2">
+<ul class="org-ul">
+<li><code>C-w</code> : 删除前一个单词</li>
+<li><code>C-u</code> : 删除光标到行首的内容</li>
+<li><code>C-r</code> : 插入寄存器内容（需后接寄存器名称，如 <code>a</code> ）</li>
+<li><code>C-t/d</code> : （增加/减少）当前行缩进</li>
+<li><code>C-p/n</code> : 补全（前/后）一个选项</li>
+<li><code>C-f/b</code> : 光标（左移/右移）一个字符</li>
+<li><code>C-a/e</code> : 移动到（行首/行尾）</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org091f8ad" class="outline-2">
+<h2 id="org091f8ad">Insert mode</h2>
+<div class="outline-text-2" id="text-org091f8ad">
+<ul class="org-ul">
+<li><code>C-y</code> : 从前面的非空行复制同列的字符。</li>
+<li><code>C-o</code> : 临时进入 <code>normal</code> 模式执行单个命令</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org2808c79" class="outline-2">
+<h2 id="org2808c79">Ex mode （ <code>:</code> 命令行）</h2>
+<div class="outline-text-2" id="text-org2808c79">
+<ul class="org-ul">
+<li><code>C-y</code> : 粘贴</li>
+<li><code>C-o</code> : 在下面插入新行，但光标在 buffer 中位置不变</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org58ff293" class="outline-2">
+<h2 id="org58ff293">Visual / Normal mode</h2>
+<div class="outline-text-2" id="text-org58ff293">
+<ul class="org-ul">
+<li><code>C-f/b</code> : （ <a href="evil_motion.html#ID-beb98150-b395-4d65-abdf-1c78ffa19b5c">motion</a> ）向（前/后）滚动一屏</li>
+<li><code>C-d/u</code> : （ <a href="evil_motion.html#ID-beb98150-b395-4d65-abdf-1c78ffa19b5c">motion</a> ）向（下/上）滚动半屏</li>
+<li><code>C-e/y</code> : 屏幕向（下/上）滚动一行，光标所在的缓冲区位置不变</li>
+<li><code>C-i/o</code> : 在跳转表中（前进/后退）</li>
+<li><code>C-p/n</code> : 替换刚粘贴的文本为杀环中（前/后）一个内容（ vim：向（上/下）移动一行）</li>
+<li><code>C-v</code> : 进入块选择模式（矩形选择）</li>
+<li><code>C-w</code> : 窗口相关快捷键入口</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org857ab9a" class="outline-2">
+<h2 id="org857ab9a">Global mode</h2>
+<div class="outline-text-2" id="text-org857ab9a">
+<ul class="org-ul">
+<li><code>C-z</code> : 切换 Emacs 原生状态 和 Evil 状态（ Vim：挂起进程）</li>
+<li><code>C-x C-c</code> : 退出 Emacs ，这是 Emacs 的默认绑定（ Vim：无此功能）</li>
+<li><code>C-g</code> : Emacs 的 <code>keyboard-quit</code> （取消键盘操作）（vim：显示当前文件和光标信息）</li>
+</ul>
+</div>
+</div>

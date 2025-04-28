@@ -1,0 +1,50 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9833747">常见 operator</a></li>
+<li><a href="#org04081d6">补充用法</a></li>
+</ul>
+</div>
+</div>
+<p>
+用户输入一个 <b>操作符（ operator ）</b> 后，再指定一个 <b>文本范围（text range）</b> 。
+</p>
+
+<div id="outline-container-org9833747" class="outline-2">
+<h2 id="org9833747">常见 operator</h2>
+<div class="outline-text-2" id="text-org9833747">
+<ul class="org-ul">
+<li><code>d</code> ：删除。</li>
+<li><code>c</code> ：修改（删除并进入插入模式）。</li>
+<li><code>y</code> ：复制（yank）。</li>
+<li><code>r</code> ：替换（等待单个字符）。</li>
+<li><code>g</code> ：某些特殊操作（如 <code>gU</code> 转为大写）。</li>
+<li><code>=</code> ：调整缩进。</li>
+<li><code>!</code> ：通过外部命令过滤。</li>
+<li><code>&gt;</code> 、 <code>&lt;</code> ：增加/减少缩进。</li>
+</ul>
+
+<p>
+示例：
+</p>
+<ul class="org-ul">
+<li><code>diw</code> ：删除当前单词，其中 <code>iw</code> 为 text object 。</li>
+<li><code>dw</code> ：删除当前位置到词尾，其中 <code>w</code> 为 motion 。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org04081d6" class="outline-2">
+<h2 id="org04081d6">补充用法</h2>
+<div class="outline-text-2" id="text-org04081d6">
+<ul class="org-ul">
+<li>批量操作：在 text range 前加上数字，进行多次添加。示例： <code>d2j</code> 删除当前行及下两
+行。</li>
+<li>等效操作：在 visual mode 下，选择 text range 再输入 operator 。示例： <code>v ap d</code>
+等效于 <code>d ap</code> 。</li>
+<li>重复操作：使用 <code>.</code> 重复上一次操作。示例： <code>diw</code> 删除一个单词后，按 <code>.</code> 可继续删除下
+一个单词。</li>
+</ul>
+</div>
+</div>

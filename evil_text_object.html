@@ -1,0 +1,11 @@
+<p>
+文本对象（Text Object），用来表示同时包括光标前后的特定文本范围，以作为
+<a href="evil_operator.html#ID-1d85ad3c-9785-461e-a99e-140368f17524">operator</a> 的参数，每种文本对象包括两类：
+</p>
+
+<ul class="org-ul">
+<li>inside（ <code>i</code> ）：仅选择对象内容，不包括边界或空白。例如， <code>diw</code> 删除单词但保留周围
+空格； <code>viq</code> 选择引用体内部，但不包含引用符号，比如 <code>"</code> 。</li>
+<li>around（ <code>a</code> ）：选择对象及其边界或空白。例如， <code>daw</code> 删除单词及其后空格； <code>vaq</code> 选择
+整个引用体，包含引用符号，比如 <code>"</code> 。</li>
+</ul>

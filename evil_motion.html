@@ -1,0 +1,110 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#orgc1bde86">字符移动</a></li>
+<li><a href="#orge047f72">单词移动</a></li>
+<li><a href="#org6a61ac0">行内移动</a></li>
+<li><a href="#orgcf189f6">行间移动</a></li>
+<li><a href="#org1b3b7cc">搜索移动</a></li>
+<li><a href="#org04cb683">语法移动</a></li>
+<li><a href="#orgbb0a710">屏幕滚动</a></li>
+<li><a href="#orgfd17b8b">标记移动</a></li>
+</ul>
+</div>
+</div>
+<p>
+Motion 用于快速移动光标，以作为 <a href="evil_operator.html#ID-1d85ad3c-9785-461e-a99e-140368f17524">operator</a> 的参数，类别如下：
+</p>
+
+<div id="outline-container-orgc1bde86" class="outline-2">
+<h2 id="orgc1bde86">字符移动</h2>
+<div class="outline-text-2" id="text-orgc1bde86">
+<ul class="org-ul">
+<li><code>h/j/k/l</code>: 向（左/下/上/右）移动一个字符。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orge047f72" class="outline-2">
+<h2 id="orge047f72">单词移动</h2>
+<div class="outline-text-2" id="text-orge047f72">
+<ul class="org-ul">
+<li><code>b</code>: 移动到当前或上一个单词开头。</li>
+<li><code>e</code>: 移动到当前或下一个单词结尾。</li>
+<li><code>w</code>: 移动到下一个单词开头。</li>
+<li><code>B</code>, <code>E</code>, <code>W</code>: 同上，但忽略标点（以空格为界）。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org6a61ac0" class="outline-2">
+<h2 id="org6a61ac0">行内移动</h2>
+<div class="outline-text-2" id="text-org6a61ac0">
+<ul class="org-ul">
+<li><code>0</code>: 移动到行首（第一个非空白字符之前）。</li>
+<li><code>^</code>: 移动到行首的第一个非空白字符。</li>
+<li><code>$</code>: 移动到行尾。</li>
+<li><code>g_</code>: 移动到行尾的最后一个非空白字符，为 <a href="#org04cb683"> <code>g</code> 扩展命令集</a> 中的一种。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgcf189f6" class="outline-2">
+<h2 id="orgcf189f6">行间移动</h2>
+<div class="outline-text-2" id="text-orgcf189f6">
+<ul class="org-ul">
+<li><code>gg</code>: 跳转到文件第一行，为 <a href="#org04cb683"> <code>g</code> 扩展命令集</a> 中的一种。</li>
+<li><code>G</code>: 跳转到文件最后一行。</li>
+<li><code>{n}G</code>: 跳转到第 n 行（如 <code>5G</code> ）。</li>
+<li><code>H/M/L</code>: 移动到屏幕（顶部/中部/底部）。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org1b3b7cc" class="outline-2">
+<h2 id="org1b3b7cc">搜索移动</h2>
+<div class="outline-text-2" id="text-org1b3b7cc">
+<ul class="org-ul">
+<li><code>/{pattern}</code> 和 <code>?{pattern}</code>: （向前/向后）搜索 pattern，跳转到匹配处。</li>
+<li><code>n/N</code>: 跳转到（下/上）一个匹配。</li>
+<li><code>f/F/t/T</code>: 行内搜索移动，见 <a href="evil_snipe.html#ID-ec040920-c0c0-4cff-9651-34d64de30293">snipe</a> 。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org04cb683" class="outline-2">
+<h2 id="org04cb683">语法移动</h2>
+<div class="outline-text-2" id="text-org04cb683">
+<ul class="org-ul">
+<li><code>%</code>: 在匹配的括号、引号或代码块之间跳转。</li>
+<li><code>[</code> 和 <code>]</code> ，移动到上一个和下一个，具体见子菜单。</li>
+<li><code>g</code> 扩展命令集，具体见子菜单。</li>
+</ul>
+<p>
+示例： <code>[{</code> : 跳转到上一个未闭合的 {; <code>]}</code>: 跳转到下一个未闭合的 }
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgbb0a710" class="outline-2">
+<h2 id="orgbb0a710">屏幕滚动</h2>
+<div class="outline-text-2" id="text-orgbb0a710">
+<ul class="org-ul">
+<li><code>C-f/b</code> : 向（前/后）滚动一屏</li>
+<li><code>C-d/u</code> : 向（下/上）滚动半屏</li>
+<li><code>zz/t/b</code>: 将当前行置于屏幕（中央/顶部/底部）。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgfd17b8b" class="outline-2">
+<h2 id="orgfd17b8b">标记移动</h2>
+<div class="outline-text-2" id="text-orgfd17b8b">
+<ul class="org-ul">
+<li><code>m{a-z}</code>: 在当前光标位置设置标记（a-z 为标记名）。</li>
+<li><code>'{a-z}</code>: 跳转到标记所在行的行首。</li>
+<li><code>`{a-z}</code>: 精确跳转到标记的字符位置。</li>
+</ul>
+</div>
+</div>

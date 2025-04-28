@@ -1,0 +1,111 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org9962a93">两种打开 session 的方式</a>
+<ul>
+<li><a href="#orgd4f3c40">Org -&gt; PDF</a></li>
+<li><a href="#orgc9efd39">PDF -&gt; Org</a></li>
+</ul>
+</li>
+<li><a href="#orgd84dd5b">关闭 session</a></li>
+<li><a href="#org503ad27">推荐的工作流</a></li>
+<li><a href="#org8de2d89">操作使用</a>
+<ul>
+<li><a href="#orgf42b8dc">创建笔记</a></li>
+<li><a href="#org3c8780a">同步</a></li>
+<li><a href="#org13e5e73">其他</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+<p>
+Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 epub 等文档）和笔记
+（ note, <a href="org.html#ID-5ee96cf1-bf16-45e6-98a7-b1615df76e6f">Org</a> 格式 ）关联的功能，使得他们之间可以同步和交互。打开 doc 和 note ，
+并关联起来，叫做 session 。
+</p>
+
+<div id="outline-container-org9962a93" class="outline-2">
+<h2 id="org9962a93">两种打开 session 的方式</h2>
+<div class="outline-text-2" id="text-org9962a93">
+</div>
+<div id="outline-container-orgd4f3c40" class="outline-3">
+<h3 id="orgd4f3c40">Org -&gt; PDF</h3>
+<div class="outline-text-3" id="text-orgd4f3c40">
+<p>
+打开 Org 文件，按 <code>SPC e</code> 打开 PDF 。首次打开时会让用户指定 PDF 文件。
+之后关联信息会记录到 Org 中，以后就不需要指定了。
+</p>
+</div>
+</div>
+<div id="outline-container-orgc9efd39" class="outline-3">
+<h3 id="orgc9efd39">PDF -&gt; Org</h3>
+<div class="outline-text-3" id="text-orgc9efd39">
+<p>
+打开 PDF （假设文件名为 foo.PDF ），按 <code>SPC e</code> 会打开 foo.org ，如果不存在会自动创
+建并记录关联信息。
+</p>
+</div>
+</div>
+</div>
+
+<div id="outline-container-orgd84dd5b" class="outline-2">
+<h2 id="orgd84dd5b">关闭 session</h2>
+<div class="outline-text-2" id="text-orgd84dd5b">
+<p>
+在 PDF 中，按 <code>q</code> ，关闭 session 。
+</p>
+</div>
+</div>
+
+<div id="outline-container-org503ad27" class="outline-2">
+<h2 id="org503ad27">推荐的工作流</h2>
+<div class="outline-text-2" id="text-org503ad27">
+<p>
+在 <b>~/org/roam/</b> 下新建一个子目录（例如：noter），将 PDF 文件放到 doc 下，然后通过
+<b>PDF -&gt; Org</b> 创建笔记就行了。这种方式的好处是 Org 可以和其他 roam 笔记互相引用。
+</p>
+</div>
+</div>
+
+<div id="outline-container-org8de2d89" class="outline-2">
+<h2 id="org8de2d89">操作使用</h2>
+<div class="outline-text-2" id="text-org8de2d89">
+</div>
+<div id="outline-container-orgf42b8dc" class="outline-3">
+<h3 id="orgf42b8dc">创建笔记</h3>
+<div class="outline-text-3" id="text-orgf42b8dc">
+<ul class="org-ul">
+<li>在 PDF 里，
+<ul class="org-ul">
+<li>直接按 <code>i</code> ，会在 Org 里创建关联到当前页的笔记。</li>
+<li>鼠标选中文本，再按 <code>i</code> ，会高亮标记文本，并在 Org 里创建关联到文本的笔记：
+<ul class="org-ul">
+<li>如果选中的文本比较短，则该文本会被作为笔记的标题。</li>
+<li>如果文本比较长，则会在笔记内容里创建对该文本的引用。</li>
+</ul></li>
+</ul></li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org3c8780a" class="outline-3">
+<h3 id="org3c8780a">同步</h3>
+<div class="outline-text-3" id="text-org3c8780a">
+<ul class="org-ul">
+<li>在 PDF 里，拖动页面，Org 会自动定位到对应的笔记。</li>
+<li>在 Org 里，按 <code>SPC e</code> ，PDF 会自动定位到对应的位置。</li>
+</ul>
+</div>
+</div>
+<div id="outline-container-org13e5e73" class="outline-3">
+<h3 id="org13e5e73">其他</h3>
+<div class="outline-text-3" id="text-org13e5e73">
+<p>
+跟 PDF 有关的命令，可以通过 <code>M-x</code> 搜索到。比如输入 <code>PDF fit width</code> 可以搜到
+<code>PDF-view-fit-width-to-window</code> ，并且看到对应的快捷键是 <code>W</code> 。所以直接按 <code>W</code> 就可适应
+宽度缩放页面了。
+</p>
+</div>
+</div>
+</div>

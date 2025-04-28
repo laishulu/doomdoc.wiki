@@ -1,0 +1,560 @@
+
+<div id="outline-container-org02fab65" class="outline-2">
+<h2 id="org02fab65">Release of "Compat" Version 30.1.0.0</h2>
+<div class="outline-text-2" id="text-org02fab65">
+<ul class="org-ul">
+<li>compat-30: Add oklab color functions.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-04-02 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgb03dfa2" class="outline-2">
+<h2 id="orgb03dfa2">Release of "Compat" Version 30.0.2.0</h2>
+<div class="outline-text-2" id="text-orgb03dfa2">
+<ul class="org-ul">
+<li>compat-30: Rename <code>trusted-files</code> to <code>trusted-content</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2025-01-04 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org44c6557" class="outline-2">
+<h2 id="org44c6557">Release of "Compat" Version 30.0.1.0</h2>
+<div class="outline-text-2" id="text-org44c6557">
+<ul class="org-ul">
+<li>compat-30: New variable <code>untrusted-content</code>.</li>
+<li>compat-30: New variable <code>trusted-files</code>.</li>
+<li>compat-30: New function <code>trusted-content-p</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2024-12-15 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgd4b0711" class="outline-2">
+<h2 id="orgd4b0711">Release of "Compat" Version 30.0.0.0</h2>
+<div class="outline-text-2" id="text-orgd4b0711">
+<ul class="org-ul">
+<li>compat-28: Mark <code>subr-native-elisp-p</code> as obsolete (renamed in Emacs 30).</li>
+<li>compat-30: New function <code>char-to-name</code>.</li>
+<li>compat-30: New function <code>obarray-clear</code>.</li>
+<li>compat-30: New function <code>interpreted-function-p</code>.</li>
+<li>compat-30: New function <code>primitive-function-p</code>.</li>
+<li>compat-30: New function <code>closurep</code>.</li>
+<li>compat-30: Add extended function <code>sort</code> with keyword arguments.</li>
+<li>compat-30: New function <code>value&lt;</code>.</li>
+<li>compat-30: Add extended <code>copy-tree</code> with support for copying records with
+non-nil optional second argument.</li>
+<li>compat-30: New macro <code>static-if</code>.</li>
+<li>compat-30: New alias <code>drop</code>.</li>
+<li>compat-30: New function <code>merge-ordered-lists</code>.</li>
+<li>compat-30: New variables <code>completion-lazy-hilit</code> and <code>completion-lazy-hilit-fn</code>
+and new function <code>completion-lazy-hilit</code>.</li>
+<li>compat-30: New function <code>require-with-check</code>.</li>
+<li>compat-30: New functions <code>find-buffer</code> and <code>get-truename-buffer</code>.</li>
+<li>compat-30: Add extended <code>completion-metadata-get</code> with support for
+<code>completion-category-overrides</code> and <code>completion-extra-properties</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2024-07-08 Mon&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orge901cfd" class="outline-2">
+<h2 id="orge901cfd">Release of "Compat" Version 29.1.4.5</h2>
+<div class="outline-text-2" id="text-orge901cfd">
+<ul class="org-ul">
+<li>Minor optimization of <code>plist-get</code> and <code>plist-put</code>.</li>
+<li>Minor compatibility adjustments for the Emacs 30 development version.</li>
+<li>A minimal version of <code>compat.el</code> will be part of Emacs 30. Emacs :core packages
+can directly <code>(require 'compat)</code> without the <code>NOERROR</code> flag. Furthermore Compat
+will not be installed unnecessarily. If a package depending on Emacs 25.1 and
+Compat 29.1 is installed on Emacs 30.1, Compat 29.1 will not be installed from
+ELPA, since Emacs 30.1 already provides the required functionality.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2024-03-16 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org34cf09c" class="outline-2">
+<h2 id="org34cf09c">Release of "Compat" Version 29.1.4.4</h2>
+<div class="outline-text-2" id="text-org34cf09c">
+<ul class="org-ul">
+<li>Fix <code>Package-Requires</code> header in compat.el</li>
+<li>Fix <code>Maintainer</code> header in compat.el</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-11-13 Mon&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgecdcdd1" class="outline-2">
+<h2 id="orgecdcdd1">Release of "Compat" Version 29.1.4.3</h2>
+<div class="outline-text-2" id="text-orgecdcdd1">
+<ul class="org-ul">
+<li>compat-29: Add function <code>char-uppercase-p</code>.</li>
+<li>compat-29: Add function <code>window-configuration-equal-p</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-11-04 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org503741c" class="outline-2">
+<h2 id="org503741c">Release of "Compat" Version 29.1.4.2</h2>
+<div class="outline-text-2" id="text-org503741c">
+<ul class="org-ul">
+<li>compat-28: Improve <code>make-separator-line</code> visuals on graphic displays.</li>
+<li>compat-28: Add <code>native-comp-available-p</code>, which always returns nil.</li>
+<li>compat-29: Add variable <code>lisp-directory</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-07-30 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org944fda7" class="outline-2">
+<h2 id="org944fda7">Release of "Compat" Version 29.1.4.1</h2>
+<div class="outline-text-2" id="text-org944fda7">
+<ul class="org-ul">
+<li>compat-29: Add <code>directory-abbrev-apply</code>.</li>
+<li>compat-29: Add <code>directory-abbrev-make-regexp</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-03-26 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org9691079" class="outline-2">
+<h2 id="org9691079">Release of "Compat" Version 29.1.4.0</h2>
+<div class="outline-text-2" id="text-org9691079">
+<ul class="org-ul">
+<li>compat-27: Drop obsolete <code>compat-call dired-get-marked-files</code>.</li>
+<li>compat-28: Add support for <code>defcustom</code> type <code>natnum</code>.</li>
+<li>compat-29: Add <code>with-restriction</code> and <code>without-restriction</code>.</li>
+<li>compat-29: Add <code>cl-constantly</code>.</li>
+<li>compat-29: Drop <code>with-narrowing</code> which was renamed to <code>with-restriction</code>.</li>
+<li>compat-28: Add support for <code>defcustom</code> type <code>key</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-03-05 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgbab19fe" class="outline-2">
+<h2 id="orgbab19fe">Release of "Compat" Version 29.1.3.4</h2>
+<div class="outline-text-2" id="text-orgbab19fe">
+<ul class="org-ul">
+<li>Ensure that <code>seq</code> is required properly both at compile time and runtime, such
+that compilation of downstream packages works even if Compat itself is not
+compiled. Magit uses a complex continuous integration system, where Magit is
+compiled and tested, while the Compat dependency is not compiled.</li>
+<li>compat-28: Add <code>process-lines-handling-status</code> and <code>process-lines-ignore-status</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-02-11 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orga9d5ebc" class="outline-2">
+<h2 id="orga9d5ebc">Release of "Compat" Version 29.1.3.3</h2>
+<div class="outline-text-2" id="text-orga9d5ebc">
+<ul class="org-ul">
+<li>compat-27: Add <code>with-suppressed-warnings</code>.</li>
+<li>compat-29: Add <code>cl-with-gensyms</code> and <code>cl-once-only</code>.</li>
+<li>compat-29: Load <code>seq</code>, which is preloaded on Emacs 29.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-02-08 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org1c47617" class="outline-2">
+<h2 id="org1c47617">Release of "Compat" Version 29.1.3.2</h2>
+<div class="outline-text-2" id="text-org1c47617">
+<ul class="org-ul">
+<li>compat-26: Add <code>make-temp-file</code> with optional argument TEXT.</li>
+<li>compat-27: Mark <code>compat-call dired-get-marked-files</code> as obsolete. See the
+section limitations in the Compat manual.</li>
+<li>compat-29: Add <code>funcall-with-delayed-message</code> and <code>with-delayed-message</code>.</li>
+<li>compat-29: Add <code>ert-with-temp-file</code> and <code>ert-with-temp-directory</code>.</li>
+<li>compat-29: Add <code>set-transient-map</code> with optional arguments MESSAGE and TIMEOUT.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-02-01 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org7fabd39" class="outline-2">
+<h2 id="org7fabd39">Release of "Compat" Version 29.1.3.1</h2>
+<div class="outline-text-2" id="text-org7fabd39">
+<ul class="org-ul">
+<li>Fix regression, which prevented loading Compat in interpreted mode. We ensure
+that Compat works interpreted and byte compiled by running the entire test
+suite twice in the CI. See <a href="https://github.com/magit/magit/issues/4858">https://github.com/magit/magit/issues/4858</a> for the
+corresponding Magit issue.</li>
+<li>compat-27: Add <code>file-name-unquote</code>.</li>
+<li>compat-28: Add <code>mark-thing-at-mouse</code>.</li>
+<li>compat-29: Replace <code>string-lines</code> with version from Emacs 29, support optional
+KEEP-NEWLINES argument.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-25 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orga3de562" class="outline-2">
+<h2 id="orga3de562">Release of "Compat" Version 29.1.3.0</h2>
+<div class="outline-text-2" id="text-orga3de562">
+<ul class="org-ul">
+<li>compat-25: Add <code>hash-table-empty-p</code>.</li>
+<li>compat-25: Add <code>macroexp-parse-body</code> and <code>macroexp-quote</code>.</li>
+<li>compat-25: Add <code>region-noncontiguous-p</code>.</li>
+<li>compat-25: Add <code>save-mark-and-excursion</code>.</li>
+<li>compat-26: Add <code>read-answer</code>.</li>
+<li>compat-26: Add <code>region-bounds</code>.</li>
+<li>compat-27: Add <code>date-ordinal-to-time</code>.</li>
+<li>compat-27: Add <code>file-size-human-readable-iec</code>.</li>
+<li>compat-27: Add <code>major-mode-suspend</code> and <code>major-mode-restore</code>.</li>
+<li>compat-27: Add <code>make-decoded-time</code>.</li>
+<li>compat-27: Add <code>minibuffer-history-value</code>.</li>
+<li>compat-27: Add <code>read-char-from-minibuffer</code>.</li>
+<li>compat-27: Add <code>ring-resize</code>.</li>
+<li>compat-28: Add <code>color-dark-p</code>.</li>
+<li>compat-28: Add <code>directory-files-and-attributes</code> with COUNT argument.</li>
+<li>compat-28: Add <code>text-quoting-style</code>.</li>
+<li>compat-28: Add <code>with-window-non-dedicated</code>.</li>
+<li>compat-29: Add <code>buffer-local-set-state</code> and <code>buffer-local-restore-state</code>.</li>
+<li>compat-29: Add <code>compiled-function-p</code>.</li>
+<li>compat-29: Add <code>count-sentences</code>.</li>
+<li>compat-29: Add <code>delete-line</code>.</li>
+<li>compat-29: Add <code>get-scratch-buffer-create</code>.</li>
+<li>compat-29: Add <code>list-of-strings-p</code>.</li>
+<li>compat-29: Add <code>plist-get</code> generalized variable.</li>
+<li>compat-29: Add <code>plistp</code>.</li>
+<li>compat-29: Add <code>read-multiple-choice</code> with LONG-FORM argument.</li>
+<li>compat-29: Add <code>readablep</code>.</li>
+<li>compat-29: Add <code>substitute-quotes</code>.</li>
+<li>compat-29: Add <code>use-region-beginning</code>, <code>use-region-end</code> and <code>use-region-noncontiguous-p</code>.</li>
+<li>compat-29: Add <code>with-narrowing</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-22 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org185c22f" class="outline-2">
+<h2 id="org185c22f">Release of "Compat" Version 29.1.2.0</h2>
+<div class="outline-text-2" id="text-org185c22f">
+<ul class="org-ul">
+<li>All compatibility functions are covered by tests!</li>
+<li>Add links from compatibility definitions to tests.</li>
+<li>BREAKING: Drop JSON parsing support (libjansson API, unused downstream).</li>
+<li>BREAKING: Drop <code>null-device</code> (unused downstream).</li>
+<li>BREAKING: Drop <code>unlock-buffer</code> (unused downstream).</li>
+<li>compat-26: Add <code>buffer-hash</code>.</li>
+<li>compat-27: Add <code>fixnump</code> and <code>bignump</code>.</li>
+<li>compat-27: Add <code>with-minibuffer-selected-window</code>.</li>
+<li>compat-27: Add generalized variables for <code>decoded-time-*</code>.</li>
+<li>compat-28: Add <code>macroexp-warn-and-return</code>.</li>
+<li>compat-28: Add <code>subr-native-elisp-p</code>.</li>
+<li>compat-28: Add <code>bounds-of-thing-at-mouse</code>.</li>
+<li>compat-29: Add <code>with-buffer-unmodified-if-unchanged</code>.</li>
+<li>compat-29: Fix and test <code>define-key</code> with REMOVE argument.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-16 Mon&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgaa7d78e" class="outline-2">
+<h2 id="orgaa7d78e">Release of "Compat" Version 29.1.1.1</h2>
+<div class="outline-text-2" id="text-orgaa7d78e">
+<ul class="org-ul">
+<li>Add tests, 167 out of 203 definitions tested (82%).</li>
+<li>compat-25: Improve algorithmic complexity of <code>sort</code>.</li>
+<li>compat-28: Add <code>make-separator-line</code>.</li>
+<li>compat-29: Minor fixes to <code>keymap-*</code> functions.</li>
+<li>compat-29: Add <code>with-memoization</code>.</li>
+<li>compat-29: Add <code>buttonize</code> and <code>buttonize-region</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-14 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org8e0a9b2" class="outline-2">
+<h2 id="org8e0a9b2">Release of "Compat" Version 29.1.1.0</h2>
+<div class="outline-text-2" id="text-org8e0a9b2">
+<ul class="org-ul">
+<li>The macros in <code>compat-macs.el</code> have been rewritten and simplified. The
+refactoring allows to further refine the criteria under which compatibility
+aliases, functions, macros and variables are installed.</li>
+<li>Remove deprecated, prefixed compatibility functions.</li>
+<li>Remove deprecated features <code>compat-help</code>, <code>compat-font-lock</code> and <code>compat-24</code>.</li>
+<li>Compat uses runtime checks (<code>boundp</code>, <code>fboundp</code>) to ensure that existing
+definitions are never overridden, when Compat is loaded on a newer Emacs than
+it was compiled on.</li>
+<li>Compat compiles without byte compilation warnings on all supported Emacs
+versions. Warnings are treated as errors in the test suite.</li>
+<li>Compat takes great care to remove unneeded definitions at compile time. On
+recent Emacs 29 the byte compiled files are empty and not loaded, such that
+Compat does not any cost to the Emacs process.</li>
+<li>compat-26: Fix and test <code>image-property</code> setter.</li>
+<li>compat-26: Fix and test <code>read-multiple-choice</code>.</li>
+<li>compat-28: Fix and test <code>with-existing-directory</code>.</li>
+<li>compat-28: Drop obsolete function <code>make-directory-autoloads</code>.</li>
+<li>compat-29: Drop broken functions <code>string-pixel-width</code> and
+<code>buffer-text-pixel-size</code>. These functions had poor performance which lead to a
+downstream issue in the doom-modeline package. If a more efficient solution is
+possible, the function will be added back. See <a href="https://github.com/emacs-compat/compat/issues/8">https://github.com/emacs-compat/compat/issues/8</a> for the bug report.</li>
+<li>compat-29: Drop broken function <code>string-limit</code>.</li>
+<li>compat-29: Drop broken macro <code>with-buffer-unmodified-if-unchanged</code>, which relied
+on <code>buffer-hash</code> which does not exist on all supported Emacs versions.</li>
+<li>compat-29: Add <code>pos-bol</code> and <code>pos-eol</code>.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-07 Sat&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgb2b2120" class="outline-2">
+<h2 id="orgb2b2120">Release of "Compat" Version 29.1.0.1</h2>
+<div class="outline-text-2" id="text-orgb2b2120">
+<ul class="org-ul">
+<li>Add multiple new tests for existing APIs.</li>
+<li>Fix bugs in compatibility functions: <code>setq-local</code>, <code>proper-list-p, prop-match-p</code>,
+<code>file-name-concat</code>, <code>replace-regexp-in-region</code>, <code>replace-string-in-region</code>.</li>
+<li>Add new Emacs 29 APIs. Some of them are still untested and may change. If you
+intend to use an Emacs 29 API please be careful and if possible contribute
+test cases. All untested functions are marked in the Compat code. Over time
+tests for all functions will be added gradually.</li>
+<li>Add the macros <code>compat-call</code> and <code>compat-function</code> to call compatibility
+functions. Since Compat avoids overwriting already existing functions, we must
+define separate compatibility function definitions for functions which changed
+their calling convention or behavior. These compatibility definitions can be
+looked up using <code>compat-function</code> and called with <code>compat-call</code>. For example <code>assoc</code>
+can be called with a <code>TESTFN</code> since Emacs 26. In Emacs 25 and older the calling
+convention was <code>(assoc KEY ALIST)</code>. In order to use the new calling convention
+you can use <code>(compat-call assoc KEY ALIST TESTFN)</code>.</li>
+<li>Deprecate all <code>compat-*</code> prefixed functions. Instead use the aforementioned
+<code>compat-call</code> or <code>compat-function</code> macros.</li>
+<li>Deprecate <code>compat-help.el</code> and <code>compat-font-lock.el.</code></li>
+<li>Development moved to GitHub.</li>
+<li>BREAKING: Drop broken function <code>func-arity</code>. Using <code>func-arity</code> is generally
+discouraged and the function is hard to implement properly due to all the
+various function types. There it is unlikely that the function will get
+reintroduced in Compat.</li>
+<li>BREAKING: Drop broken function <code>directory-files-recursively</code>. In case you need
+this function, a patch including tests is welcome.</li>
+<li>BREAKING: Drop support for Emacs 24.3. Emacs 24.4 is required now. In case you
+still need Emacs 24.3 support, you can rely on Compat 28.1.2.2.</li>
+</ul>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2023-01-05 Thu&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgc269d82" class="outline-2">
+<h2 id="orgc269d82">Release of "Compat" Version 28.1.2.2</h2>
+<div class="outline-text-2" id="text-orgc269d82">
+<p>
+This is a minor release that hopes to address <a href="https://todo.sr.ht/~pkal/compat/7">https://todo.sr.ht/~pkal/compat/7</a>.
+</p>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-08-25 Thu&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org9832f4e" class="outline-2">
+<h2 id="org9832f4e">Release of "Compat" Version 28.1.2.1</h2>
+<div class="outline-text-2" id="text-org9832f4e">
+<p>
+This is a minor release adding the following changes:
+</p>
+
+<ul class="org-ul">
+<li>Add <code>derived-mode-p</code> defined in Emacs 27</li>
+<li>Add <code>provided-mode-derived-p</code> defined in Emacs 27</li>
+<li>Add <code>read-multiple-choice</code> defined in Emacs 26</li>
+<li>Add <code>file-name-absolute-p</code> defined in Emacs 28</li>
+</ul>
+
+<p>
+The only other notable change is that the manual has been rewritten to
+include much more documentation that had been the case previously.
+</p>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-08-24 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgc6d1438" class="outline-2">
+<h2 id="orgc6d1438">Release of "Compat" Version 28.1.2.0</h2>
+<div class="outline-text-2" id="text-orgc6d1438">
+<p>
+The main change of this release has been the major simplification of
+Compat's initialisation system, improving the situation around issues
+people had been reporting (<a href="https://todo.sr.ht/~pkal/compat/4">https://todo.sr.ht/~pkal/compat/4</a>, once again) with unconventional
+or unpopular packaging systems.
+</p>
+
+<p>
+In addition to this, the following functional changes have been made:
+</p>
+
+<ul class="org-ul">
+<li>Fix <code>format-prompt</code> of an empty string as "default" argument</li>
+<li>Add <code>decoded-time-period</code> defined in Emacs 28</li>
+<li>Add <code>subr-primitive-p</code> defined in Emacs 28</li>
+</ul>
+
+<p>
+Minor improvements to manual are also part of this release.
+</p>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-07-18 Mon&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org7726fbb" class="outline-2">
+<h2 id="org7726fbb">Release of "Compat" Version 28.1.1.3</h2>
+<div class="outline-text-2" id="text-org7726fbb">
+<p>
+This release just contains a hot-fix for an issue introduced in the
+last version, where compat.el raises an error during byte compilation.
+See <a href="https://todo.sr.ht/~pkal/compat/4">https://todo.sr.ht/~pkal/compat/4</a>.
+</p>
+
+<p>
+(Release <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-06-19 Sun&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-orga2c536b" class="outline-2">
+<h2 id="orga2c536b">Release of "Compat" Version 28.1.1.2</h2>
+<div class="outline-text-2" id="text-orga2c536b">
+<p>
+Two main changes have necessitated a new patch release:
+</p>
+
+<ol class="org-ol">
+<li>Fix issues related to the loading of compat when uncompiled.  See
+<a href="https://lists.sr.ht/~pkal/compat-devel/%3C20220530191000.2183047-1-jonas%40bernoul.li%3E">this thread</a> for more details on the problem.</li>
+<li>Fix issues related to the loading of compat on old pre-releases
+(think of 28.0.50). See <a href="https://lists.sr.ht/~pkal/compat-devel/%3Cf8635d7d-e233-448f-b325-9e850363241c%40www.fastmail.com%3E">this thread</a> for more details on the
+problem.</li>
+</ol>
+
+<p>
+(Released <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-06-22 Wed&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org4e572e5" class="outline-2">
+<h2 id="org4e572e5">Release of "Compat" Version 28.1.1.1</h2>
+<div class="outline-text-2" id="text-org4e572e5">
+<p>
+This is a minor release fixing a bug in <code>json-serialize</code>, that could
+cause unintended side-effects, not related to packages using Compat
+directly (see <a href="https://todo.sr.ht/~pkal/compat/2">https://todo.sr.ht/~pkal/compat/2</a>).
+</p>
+
+<p>
+(Released <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-05-05 Thu&gt;</span></span>)
+</p>
+</div>
+</div>
+
+<div id="outline-container-org18422d1" class="outline-2">
+<h2 id="org18422d1">Release of "Compat" Version 28.1.1.0</h2>
+<div class="outline-text-2" id="text-org18422d1">
+<p>
+This release mostly fixes a number of smaller bugs that were not
+identified as of 28.1.0.0.  Nevertheless these warrant a version bump,
+as some of these changes a functional.  These include:
+</p>
+
+<ul class="org-ul">
+<li>The addition of the <code>file-attribute-*</code> accessor functions.</li>
+<li>The addition of <code>file-attribute-collect</code>.</li>
+<li>Improvements to the Texinfo manual (via Jonas Bernoulli's recent
+work on <code>ox-texinfo</code>).  For the time being, the Texinfo file is
+maintained in the repository itself, next to the <code>MANUAL</code> file.
+This might change in the future.</li>
+<li>Adding a prefix to <code>string-trim</code>, <code>string-trim-left</code> and
+<code>string-trim-right</code> (i.e. now <code>compat-string-trim</code>,
+<code>compat-string-trim-left</code> and <code>compat-string-trim-right</code>)</li>
+<li>Improving the version inference used in the <code>compat-*</code> macros.
+This improves the compile-time optimisation that strips away
+functions that are known to be defined for a specific version.</li>
+<li>The addition of generalised variable (<code>setf</code>) support for
+<code>compat-alist-get</code>.</li>
+<li>The addition of <code>image-property</code> and generalised variable support
+for <code>image-property</code>.</li>
+<li>The addition of the function <code>compat-executable-find</code>.</li>
+<li>The addition of the function <code>compat-dired-get-marked-files</code>.</li>
+<li>The addition of the function <code>exec-path</code>.</li>
+<li>The addition of the function <code>make-lock-file-name</code>.</li>
+<li>The addition of the function <code>null-device</code>.</li>
+<li>The addition of the function <code>time-equal-p</code>.</li>
+<li>The addition of the function <code>date-days-in-month</code>.</li>
+<li>Handling out-of-directory byte compilation better.</li>
+<li>Fixing the usage and edge-cases of <code>and-let*</code>.</li>
+</ul>
+
+<p>
+(Released <span class="timestamp-wrapper"><span class="timestamp">&lt;2022-04-22 Fri&gt;</span></span>)
+</p>
+</div>
+</div>

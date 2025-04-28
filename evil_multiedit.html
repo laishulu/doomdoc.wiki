@@ -1,0 +1,18 @@
+<p>
+多光标编辑流程：先标记，后编辑。
+</p>
+
+<ol class="org-ol">
+<li>标记：
+<ul class="org-ul">
+<li>normal/viaul mode 下： <code>M-d</code> 标记当前单词，继续按 <code>M-d</code> 或 <code>M-D</code> 则向前或向后标记
+下一个。</li>
+<li>visual mode 下：选好文本之后，按 <code>R</code> 标记当前 buffer 所有的匹配项。</li>
+</ul></li>
+<li>跳转： <code>C-n</code> 和 <code>C-p</code> 跳转到下一个 / 上一个标记</li>
+<li>反标记 / 重新标记： <code>RET</code>
+<ul class="org-ul">
+<li>normal mode 下：翻转当前光标下的标记</li>
+<li>visual mode 下：清除选中文本之外的标记</li>
+</ul></li>
+</ol>

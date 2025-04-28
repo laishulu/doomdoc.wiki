@@ -1,0 +1,79 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org4eb60c9">必须确认的配置</a>
+<ul>
+<li><a href="#orgac548fc"><i>edit.el</i> 文件中的输入法 ID</a></li>
+<li><a href="#orgc74861e"><i>Evil.el</i> 文件中的拼音搜索码表</a></li>
+</ul>
+</li>
+<li><a href="#orgdecd1f8">中文编辑</a></li>
+<li><a href="#org703189e">中文搜索</a></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org4eb60c9" class="outline-2">
+<h2 id="org4eb60c9">必须确认的配置</h2>
+<div class="outline-text-2" id="text-org4eb60c9">
+</div>
+<div id="outline-container-orgac548fc" class="outline-3">
+<h3 id="orgac548fc"><i>edit.el</i> 文件中的输入法 ID</h3>
+<div class="outline-text-3" id="text-orgac548fc">
+<div class="org-src-container">
+<pre class="src src-elisp">(sis-ism-lazyman-config
+ ;; 英文输入法 id
+ "com.apple.keylayout.US"
+ ;; 中文输入法 id
+ "org.fcitx.inputmethod.Fcitx5.fcitx5")
+</pre>
+</div>
+<p>
+在终端里，切换到相应的输入法，运行 <i>macism</i> 即可得到输入法的 <i>id</i> 。
+</p>
+</div>
+</div>
+
+<div id="outline-container-orgc74861e" class="outline-3">
+<h3 id="orgc74861e"><i>Evil.el</i> 文件中的拼音搜索码表</h3>
+<div class="outline-text-3" id="text-orgc74861e">
+<div class="org-src-container">
+<pre class="src src-elisp">(setq-default Evil-pinyin-scheme
+              ;; 小鹤双拼码表
+              'simplified-xiaohe-all)
+如果用的是全拼，删掉这行配置，使用默认值即可。
+</pre>
+</div>
+</div>
+</div>
+</div>
+
+<div id="outline-container-orgdecd1f8" class="outline-2">
+<h2 id="orgdecd1f8">中文编辑</h2>
+<div class="outline-text-2" id="text-orgdecd1f8">
+<ul class="org-ul">
+<li>不同的输入法下，光标颜色不同。</li>
+<li>临时英文输入区（背景颜色不同）
+<ul class="org-ul">
+<li>insert mode ：中文输入法下输入空格，则会打开临时区。</li>
+<li>下列操作会关闭临时区：
+<ul class="org-ul">
+<li>连续两个空格</li>
+<li><code>RET</code> 键</li>
+<li>光标移出临时区</li>
+</ul></li>
+</ul></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org703189e" class="outline-2">
+<h2 id="org703189e">中文搜索</h2>
+<div class="outline-text-2" id="text-org703189e">
+<ul class="org-ul">
+<li><code>f</code> / <code>F</code> / <code>t</code> / <code>T</code> / <code>s</code> / <code>S</code> ：中文拼音首字母</li>
+<li><code>/</code> / <code>%</code> / ：中文拼音首字母前加上 <code>:</code> ，例如： <code>/:py</code> 可以匹配 <code>拼音</code> 。</li>
+</ul>
+</div>
+</div>

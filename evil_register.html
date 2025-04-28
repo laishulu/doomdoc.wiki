@@ -1,0 +1,83 @@
+<div id="table-of-contents" role="doc-toc">
+<h2>Table of Contents</h2>
+<div id="text-table-of-contents" role="doc-toc">
+<ul>
+<li><a href="#org535a73c">寄存器的类型</a></li>
+<li><a href="#org1b9e91a">使用寄存器</a></li>
+<li><a href="#org772ec2c">查看寄存器</a></li>
+<li><a href="#orgfc7db37">高级用法</a></li>
+</ul>
+</div>
+</div>
+<p>
+在 <a href="evil.html#ID-ffc5e2c0-1e29-4a7f-a8b9-db9073a1733c">Emacs Evil</a> 中， <b>寄存器（ register )</b> 是一组命名的存储槽，每个槽可以存储文
+本、命令或其他数据，用户可以通过特定的按键组合将内容存入寄存器，或从寄存器中提
+取内容。
+</p>
+
+<div id="outline-container-org535a73c" class="outline-2">
+<h2 id="org535a73c">寄存器的类型</h2>
+<div class="outline-text-2" id="text-org535a73c">
+<ul class="org-ul">
+<li><b><b>无名寄存器</b></b> ( <code>""</code> ): 默认寄存器，用于存储最近的剪切或复制内容。</li>
+<li><b><b>命名寄存器</b></b> ( <code>"a</code> 至 <code>"z</code> ): 用户可以手动指定存储内容的寄存器。</li>
+<li><b><b>只读寄存器</b></b>:
+<ul class="org-ul">
+<li><code>".</code> : 存储最近插入的文本。</li>
+<li><code>"%</code> : 存储当前文件的文件名。</li>
+<li><code>":</code> : 存储最近执行的命令。</li>
+<li><code>"#</code> : 存储当前缓冲区的交替文件名。</li>
+</ul></li>
+<li><b><b>数字寄存器</b></b> ( <code>"0</code> 至 <code>"9</code> ): 用于存储最近的 yank（复制）或 delete（删除）操作历
+史。 <code>"0</code> 存储最近的 yank， <code>"1</code> 至 <code>"9</code> 存储最近的删除操作。</li>
+<li><b><b>小删除寄存器</b></b> ( <code>"-</code> ): 存储最近的小范围删除（例如，删除一个单词）。</li>
+<li><b><b>黑洞寄存器</b></b> ( <code>"_</code> ): 用于丢弃内容，写入此寄存器不会保存任何数据。</li>
+<li><b><b>系统剪贴板寄存器</b></b> ( <code>"+</code> 和 <code>"*</code> ): 用于与系统剪贴板交互。 <code>"+</code> 通常对应系统剪贴板，
+<code>"*</code> 对应鼠标中键剪贴板（在 X11 系统中）。</li>
+<li><b><b>表达式寄存器</b></b> ( <code>"=</code> ): 用于执行 Emacs Lisp 表达式并插入结果。</li>
+<li><b><b>搜索寄存器</b></b> ( <code>"/</code> ): 存储最近的搜索模式。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org1b9e91a" class="outline-2">
+<h2 id="org1b9e91a">使用寄存器</h2>
+<div class="outline-text-2" id="text-org1b9e91a">
+<ul class="org-ul">
+<li>normal mode ：通过 <code>"{name}</code> 来使用寄存器
+<ul class="org-ul">
+<li><code>"ayw</code> : 将当前单词复制到寄存器 a。</li>
+<li><code>"bdd</code> : 将当前行删除并存储到寄存器 b。</li>
+<li><code>"ap</code> : 粘贴寄存器 a 中的内容。</li>
+</ul></li>
+<li>insert mode:
+<ul class="org-ul">
+<li><code>C-r a</code> ：插入寄存器 <code>a</code> 的内容。</li>
+<li><code>C-r = 2+3 RET</code> ：插入 <code>5</code> 。其中 <code>=</code> 是表达式寄存器。</li>
+</ul></li>
+<li>ex command:
+<ul class="org-ul">
+<li><code>:put a</code> ：插入寄存器 <code>a</code> 的内容。</li>
+</ul></li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org772ec2c" class="outline-2">
+<h2 id="org772ec2c">查看寄存器</h2>
+<div class="outline-text-2" id="text-org772ec2c">
+<ul class="org-ul">
+<li><code>:registers</code> 或 <code>:reg</code> 可以显示所有寄存器的内容。</li>
+<li><code>:reg a</code> 显示寄存器 a 的内容。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-orgfc7db37" class="outline-2">
+<h2 id="orgfc7db37">高级用法</h2>
+<div class="outline-text-2" id="text-orgfc7db37">
+<p>
+<a href="evil_macro.html#ID-76d8768d-bacf-49ee-9e82-93cede2dff90">宏（ macro ）</a>的录制和播放。
+</p>
+</div>
+</div>
