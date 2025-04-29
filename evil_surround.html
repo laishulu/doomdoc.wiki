@@ -2,16 +2,16 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org75df934">Normal mode 中</a>
+<li><a href="#org11ba5de">Normal mode 中</a>
 <ul>
-<li><a href="#orgc5dc01d">添加 surround</a></li>
-<li><a href="#orgdf06fa1">修改 surround</a></li>
-<li><a href="#org5752084">删除 surround</a></li>
+<li><a href="#org17fedf8">添加 surround</a></li>
+<li><a href="#orgfbb155d">修改 surround</a></li>
+<li><a href="#org8f427d4">删除 surround</a></li>
 </ul>
 </li>
-<li><a href="#orge851f1d">Visual mode 中</a></li>
-<li><a href="#org02c64ab">重复操作</a></li>
-<li><a href="#orgac6e99d">分行模式</a></li>
+<li><a href="#org590c43b">Visual mode 中</a></li>
+<li><a href="#orgc7ccede">重复操作</a></li>
+<li><a href="#orgc2d32c6">分行模式</a></li>
 </ul>
 </div>
 </div>
@@ -19,13 +19,13 @@
 快速操作 <a href="evil_text_range.html#ID-ca6d17cf-4596-4c49-ac4b-46c278215625">text range</a> 周围的字符（如括号、引号、标签等）
 </p>
 
-<div id="outline-container-org75df934" class="outline-2">
-<h2 id="org75df934">Normal mode 中</h2>
-<div class="outline-text-2" id="text-org75df934">
+<div id="outline-container-org11ba5de" class="outline-2">
+<h2 id="org11ba5de">Normal mode 中</h2>
+<div class="outline-text-2" id="text-org11ba5de">
 </div>
-<div id="outline-container-orgc5dc01d" class="outline-3">
-<h3 id="orgc5dc01d">添加 surround</h3>
-<div class="outline-text-3" id="text-orgc5dc01d">
+<div id="outline-container-org17fedf8" class="outline-3">
+<h3 id="org17fedf8">添加 surround</h3>
+<div class="outline-text-3" id="text-org17fedf8">
 <ul class="org-ul">
 <li>命令： <code>ys{text range}{char}</code> ，在指定 <b>text range</b> 的文本周围添加{char} 表示的
 包围字符, <code>y</code> 是指 <code>you</code> 。</li>
@@ -34,9 +34,9 @@
 </div>
 </div>
 
-<div id="outline-container-orgdf06fa1" class="outline-3">
-<h3 id="orgdf06fa1">修改 surround</h3>
-<div class="outline-text-3" id="text-orgdf06fa1">
+<div id="outline-container-orgfbb155d" class="outline-3">
+<h3 id="orgfbb155d">修改 surround</h3>
+<div class="outline-text-3" id="text-orgfbb155d">
 <ul class="org-ul">
 <li>命令： <code>cs{old-char}{new-char}</code> ，将文本周围的 {old-char} 替换为 {new-char},
 <code>c</code> 是指 <code>change</code> 。</li>
@@ -46,9 +46,9 @@
 </div>
 </div>
 
-<div id="outline-container-org5752084" class="outline-3">
-<h3 id="org5752084">删除 surround</h3>
-<div class="outline-text-3" id="text-org5752084">
+<div id="outline-container-org8f427d4" class="outline-3">
+<h3 id="org8f427d4">删除 surround</h3>
+<div class="outline-text-3" id="text-org8f427d4">
 <ul class="org-ul">
 <li>命令： <code>ds{char}</code> ，删除文本周围的 {char} 表示的 surround ， <code>d</code> 是指 <code>delete</code> 。</li>
 <li>示例：输入 <code>ds"'</code> ：将 <code>"word"</code> 改为 <code>word</code> 。</li>
@@ -58,9 +58,9 @@
 </div>
 </div>
 
-<div id="outline-container-orge851f1d" class="outline-2">
-<h2 id="orge851f1d">Visual mode 中</h2>
-<div class="outline-text-2" id="text-orge851f1d">
+<div id="outline-container-org590c43b" class="outline-2">
+<h2 id="org590c43b">Visual mode 中</h2>
+<div class="outline-text-2" id="text-org590c43b">
 <ul class="org-ul">
 <li>选中文本后按 ~s{char}~：为选中文本添加 {char} 表示的 surround 。</li>
 <li>示例：
@@ -71,9 +71,9 @@
 </div>
 </div>
 
-<div id="outline-container-org02c64ab" class="outline-2">
-<h2 id="org02c64ab">重复操作</h2>
-<div class="outline-text-2" id="text-org02c64ab">
+<div id="outline-container-orgc7ccede" class="outline-2">
+<h2 id="orgc7ccede">重复操作</h2>
+<div class="outline-text-2" id="text-orgc7ccede">
 <p>
 支持按键 <code>.</code> 的重复功能。例如，执行 <code>ysiw"</code> 后，移动光标到另一个单词，按 <code>.</code> 可重复添
 加引号。
@@ -81,9 +81,9 @@
 </div>
 </div>
 
-<div id="outline-container-orgac6e99d" class="outline-2">
-<h2 id="orgac6e99d">分行模式</h2>
-<div class="outline-text-2" id="text-orgac6e99d">
+<div id="outline-container-orgc2d32c6" class="outline-2">
+<h2 id="orgc2d32c6">分行模式</h2>
+<div class="outline-text-2" id="text-orgc2d32c6">
 <p>
 将左右 surround 和 text range 分行，方法：
 </p>

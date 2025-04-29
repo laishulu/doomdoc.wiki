@@ -2,23 +2,24 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgd2dcfc1">文件操作</a></li>
-<li><a href="#org6a8ab4c">缓冲区与窗口管理</a></li>
-<li><a href="#org75b01c8">编辑与文本操作</a></li>
-<li><a href="#orgb5c478f">搜索与跳转</a></li>
-<li><a href="#org20bbdcc">其他实用命令</a></li>
+<li><a href="#org18494e6">文件操作</a></li>
+<li><a href="#org66ae377">缓冲区与窗口管理</a></li>
+<li><a href="#org3275ca3">编辑与文本操作</a></li>
+<li><a href="#org0de0eda">搜索与跳转</a></li>
+<li><a href="#orgf01372f">其他实用命令</a></li>
 </ul>
 </div>
 </div>
 <p>
 在 Emacs 的 Evil 模式中，以 <code>:</code> 开头的命令（称为 Ex 命令）是从 Vim 继承而来的，这
 些命令通常在 <code>normal</code> 模式下通过输入 <code>:</code> 进入命令行模式（ Ex 模式）来触发。可以通过
-插件或自定义配置扩展 Ex 命令。
+插件或自定义配置扩展 Ex 命令。 输入 <code>M-x describe-variable</code> ，然后输入
+<code>evil-ex-commands</code> 可以查看所有的 Ex 命令。
 </p>
 
-<div id="outline-container-orgd2dcfc1" class="outline-2">
-<h2 id="orgd2dcfc1">文件操作</h2>
-<div class="outline-text-2" id="text-orgd2dcfc1">
+<div id="outline-container-org18494e6" class="outline-2">
+<h2 id="org18494e6">文件操作</h2>
+<div class="outline-text-2" id="text-org18494e6">
 <ul class="org-ul">
 <li><code>:w</code> : 保存当前缓冲区（写入文件）。</li>
 <li><code>:q</code> : 退出当前窗口或 Emacs（如果只有一个窗口）。</li>
@@ -30,9 +31,9 @@
 </div>
 </div>
 
-<div id="outline-container-org6a8ab4c" class="outline-2">
-<h2 id="org6a8ab4c">缓冲区与窗口管理</h2>
-<div class="outline-text-2" id="text-org6a8ab4c">
+<div id="outline-container-org66ae377" class="outline-2">
+<h2 id="org66ae377">缓冲区与窗口管理</h2>
+<div class="outline-text-2" id="text-org66ae377">
 <ul class="org-ul">
 <li><code>:b &lt;buffer&gt;</code> : 切换到指定缓冲区（可使用缓冲区名称或编号）。</li>
 <li><code>:bd</code> : 删除当前缓冲区（关闭文件）。</li>
@@ -45,9 +46,9 @@
 </div>
 </div>
 
-<div id="outline-container-org75b01c8" class="outline-2">
-<h2 id="org75b01c8">编辑与文本操作</h2>
-<div class="outline-text-2" id="text-org75b01c8">
+<div id="outline-container-org3275ca3" class="outline-2">
+<h2 id="org3275ca3">编辑与文本操作</h2>
+<div class="outline-text-2" id="text-org3275ca3">
 <ul class="org-ul">
 <li><code>:s/pattern/replacement</code> : 在当前行替换匹配的模式（支持正则表达式）。</li>
 <li><code>:%s/pattern/replacement/g</code> : 在整个缓冲区替换所有匹配的模式。</li>
@@ -58,9 +59,9 @@
 </div>
 </div>
 
-<div id="outline-container-orgb5c478f" class="outline-2">
-<h2 id="orgb5c478f">搜索与跳转</h2>
-<div class="outline-text-2" id="text-orgb5c478f">
+<div id="outline-container-org0de0eda" class="outline-2">
+<h2 id="org0de0eda">搜索与跳转</h2>
+<div class="outline-text-2" id="text-org0de0eda">
 <ul class="org-ul">
 <li><code>:n</code>: 跳转到第 n 行（如 <code>:5</code> 跳转到第 5 行）。</li>
 <li><code>:/pattern</code> : 向前搜索指定模式。</li>
@@ -71,9 +72,9 @@
 </div>
 </div>
 
-<div id="outline-container-org20bbdcc" class="outline-2">
-<h2 id="org20bbdcc">其他实用命令</h2>
-<div class="outline-text-2" id="text-org20bbdcc">
+<div id="outline-container-orgf01372f" class="outline-2">
+<h2 id="orgf01372f">其他实用命令</h2>
+<div class="outline-text-2" id="text-orgf01372f">
 <ul class="org-ul">
 <li><code>:h &lt;topic&gt;</code> : 打开 Emacs 或 Evil 的帮助（例如 <code>:h Evil-mode</code> ）。</li>
 <li><code>:undo</code> : 撤销上一次操作。</li>
