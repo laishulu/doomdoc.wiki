@@ -2,11 +2,16 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#org18494e6">文件操作</a></li>
-<li><a href="#org66ae377">缓冲区与窗口管理</a></li>
-<li><a href="#org3275ca3">编辑与文本操作</a></li>
-<li><a href="#org0de0eda">搜索与跳转</a></li>
-<li><a href="#orgf01372f">其他实用命令</a></li>
+<li><a href="#org49d8a3c">文件与缓冲区管理</a></li>
+<li><a href="#orgaf7155f">窗口与标签管理</a></li>
+<li><a href="#org00989e7">文本编辑与操作</a></li>
+<li><a href="#org7b214f5">搜索与替换</a></li>
+<li><a href="#org28c693a">导航与跳转</a></li>
+<li><a href="#org16c310d">版本控制与 Git</a></li>
+<li><a href="#org1b0227f">调试与编译</a></li>
+<li><a href="#org3bd665d">会话与工作区管理</a></li>
+<li><a href="#org97fa65d">其他工具与功能</a></li>
+<li><a href="#org7c9401f">退出与关闭</a></li>
 </ul>
 </div>
 </div>
@@ -17,70 +22,230 @@
 <code>evil-ex-commands</code> 可以查看所有的 Ex 命令。
 </p>
 
-<div id="outline-container-org18494e6" class="outline-2">
-<h2 id="org18494e6">文件操作</h2>
-<div class="outline-text-2" id="text-org18494e6">
+<div id="outline-container-org49d8a3c" class="outline-2">
+<h2 id="org49d8a3c">文件与缓冲区管理</h2>
+<div class="outline-text-2" id="text-org49d8a3c">
+<p>
+这些命令用于管理文件、缓冲区和窗口的操作。
+</p>
+
 <ul class="org-ul">
-<li><code>:w</code> : 保存当前缓冲区（写入文件）。</li>
-<li><code>:q</code> : 退出当前窗口或 Emacs（如果只有一个窗口）。</li>
-<li><code>:wq</code> 或 <code>:x</code> : 保存并退出。</li>
-<li><code>:q!</code> : 强制退出，不保存更改。</li>
-<li><code>:e &lt;filename&gt;</code> : 打开指定文件。</li>
-<li><code>:saveas &lt;filename&gt;</code> : 将当前缓冲区另存为指定文件。</li>
+<li><code>e</code> / <code>edit</code> : 编辑文件，打开或重新加载指定文件。</li>
+<li><code>w</code> / <code>write</code> : 保存当前缓冲区到文件。</li>
+<li><code>wa</code> / <code>wall</code> : 保存所有修改过的缓冲区。</li>
+<li><code>save</code> / <code>saveas</code> : 保存文件或另存为。</li>
+<li><code>update</code> / <code>up</code> : 更新文件（仅在修改时保存）。</li>
+<li><code>b</code> / <code>buffer</code> : 切换到指定缓冲区。</li>
+<li><code>bn</code> / <code>bnext</code> : 切换到下一个缓冲区。</li>
+<li><code>bp</code> / <code>bprevious</code> : 切换到上一个缓冲区。</li>
+<li><code>bd</code> / <code>bdelete</code> : 删除缓冲区。</li>
+<li><code>bw</code> / <code>bwipeout</code> : 完全擦除缓冲区（包括未保存的更改）。</li>
+<li><code>badd</code> : 添加文件到缓冲区列表。</li>
+<li><code>ls</code> / <code>buffers</code> : 列出所有缓冲区（调用 <code>ibuffer</code> ）。</li>
+<li><code>files</code> : 显示文件列表。</li>
+<li><code>enew</code> : 创建一个新的空缓冲区。</li>
+<li><code>vnew</code> : 在垂直分割窗口中创建新缓冲区。</li>
+<li><code>new</code> : 在水平分割窗口中创建新缓冲区。</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org66ae377" class="outline-2">
-<h2 id="org66ae377">缓冲区与窗口管理</h2>
-<div class="outline-text-2" id="text-org66ae377">
+<div id="outline-container-orgaf7155f" class="outline-2">
+<h2 id="orgaf7155f">窗口与标签管理</h2>
+<div class="outline-text-2" id="text-orgaf7155f">
+<p>
+这些命令用于管理窗口分割和标签（工作区）。
+</p>
+
 <ul class="org-ul">
-<li><code>:b &lt;buffer&gt;</code> : 切换到指定缓冲区（可使用缓冲区名称或编号）。</li>
-<li><code>:bd</code> : 删除当前缓冲区（关闭文件）。</li>
-<li><code>:sp</code> : 水平分割窗口。</li>
-<li><code>:vsp</code> : 垂直分割窗口。</li>
-<li><code>:tabnew</code> : 创建新标签页。</li>
-<li><code>:tabnext</code> 或 <code>:tabn</code> : 切换到下一个标签页。</li>
-<li><code>:tabprevious</code> 或 <code>:tabp</code> : 切换到上一个标签页。</li>
+<li><code>split</code> / <code>sp</code> : 水平分割当前窗口。</li>
+<li><code>vsplit</code> / <code>vs</code> : 垂直分割当前窗口。</li>
+<li><code>sview</code> / <code>sv</code> : 以只读模式水平分割窗口。</li>
+<li><code>close</code> : 关闭当前窗口。</li>
+<li><code>only</code> : 关闭其他所有窗口，仅保留当前窗口。</li>
+<li><code>tabnew</code> : 创建一个新的工作区（标签）。</li>
+<li><code>tabnext</code> : 切换到下一个工作区。</li>
+<li><code>tabprevious</code> / <code>tabprev</code> : 切换到上一个工作区。</li>
+<li><code>tabclose</code> / <code>tabc</code> : 关闭当前工作区。</li>
+<li><code>tabonly</code> : 关闭其他所有工作区。</li>
+<li><code>tabrename</code> : 重命名当前工作区。</li>
+<li><code>tabload</code> : 加载保存的工作区。</li>
+<li><code>tabsave</code> : 保存当前工作区。</li>
+<li><code>tabs</code> : 显示工作区列表。</li>
+<li><code>tablast</code> : 切换到上一个使用的工作区。</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org3275ca3" class="outline-2">
-<h2 id="org3275ca3">编辑与文本操作</h2>
-<div class="outline-text-2" id="text-org3275ca3">
+<div id="outline-container-org00989e7" class="outline-2">
+<h2 id="org00989e7">文本编辑与操作</h2>
+<div class="outline-text-2" id="text-org00989e7">
+<p>
+这些命令用于文本的编辑、移动和格式化。
+</p>
+
 <ul class="org-ul">
-<li><code>:s/pattern/replacement</code> : 在当前行替换匹配的模式（支持正则表达式）。</li>
-<li><code>:%s/pattern/replacement/g</code> : 在整个缓冲区替换所有匹配的模式。</li>
-<li><code>:d</code> : 删除当前行（等同于 Vim 的 <code>dd</code> ）。</li>
-<li><code>:y</code> : 复制当前行（等同于 Vim 的 <code>yy</code> ）。</li>
-<li><code>:&gt;</code> / <code>:&lt;</code> : 缩进或取消缩进选定的行（例如 <code>:&gt;</code> 增加缩进， <code>:&lt;</code> 减少缩进）。</li>
+<li><code>d</code> / <code>delete</code> : 删除指定范围的文本。</li>
+<li><code>c</code> / <code>change</code> : 更改指定范围的文本。</li>
+<li><code>y</code> / <code>yank</code> : 复制指定范围的文本。</li>
+<li><code>p</code> / <code>put</code> : 粘贴文本。</li>
+<li><code>m</code> / <code>move</code> : 移动文本到指定位置。</li>
+<li><code>co</code> / <code>copy</code> / <code>t</code> : 复制文本到指定位置。</li>
+<li><code>j</code> / <code>join</code> : 合并指定范围的行。</li>
+<li><code>&lt;</code> : 向左缩进文本。</li>
+<li><code>&gt;</code> : 向右缩进文本。</li>
+<li><code>center</code> / <code>ce</code> : 居中对齐文本。</li>
+<li><code>left</code> / <code>le</code> : 左对齐文本。</li>
+<li><code>right</code> / <code>ri</code> : 右对齐文本。</li>
+<li><code>align</code> / <code>al</code> : 对齐文本（自定义对齐方式）。</li>
+<li><code>ralign</code> / <code>ral</code> : 右对齐文本（自定义）。</li>
+<li><code>sort</code> / <code>sor</code> : 对指定范围的文本进行排序。</li>
+<li><code>reverse</code> / <code>rev</code> : 反转指定范围的行序。</li>
+<li><code>narrow</code> / <code>na</code> : 缩小编辑范围到指定区域。</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-org0de0eda" class="outline-2">
-<h2 id="org0de0eda">搜索与跳转</h2>
-<div class="outline-text-2" id="text-org0de0eda">
+<div id="outline-container-org7b214f5" class="outline-2">
+<h2 id="org7b214f5">搜索与替换</h2>
+<div class="outline-text-2" id="text-org7b214f5">
+<p>
+这些命令用于文本的搜索和替换操作。
+</p>
+
 <ul class="org-ul">
-<li><code>:n</code>: 跳转到第 n 行（如 <code>:5</code> 跳转到第 5 行）。</li>
-<li><code>:/pattern</code> : 向前搜索指定模式。</li>
-<li><code>:?pattern</code> : 向后搜索指定模式。</li>
-<li><code>:jumps</code> : 显示跳转列表（历史光标位置）。</li>
-<li><code>:marks</code> : 显示所有标记。</li>
+<li><code>s</code> / <code>substitute</code> : 替换文本。</li>
+<li><code>&amp;</code> : 重复上一次替换操作。</li>
+<li><code>&amp;&amp;</code> : 重复上一次替换并应用标志。</li>
+<li><code>@</code> : 重复上一次 Ex 命令。</li>
+<li><code>pg</code> / <code>pgrep</code> : 在项目中搜索文本。</li>
+<li><code>pggrep</code> : 从当前目录开始在项目中搜索。</li>
+<li><code>swiper</code> / <code>sw</code> : 使用 Swiper 进行增量搜索。</li>
+<li><code>nohl</code> / <code>nohlsearch</code> : 清除搜索高亮。</li>
 </ul>
 </div>
 </div>
 
-<div id="outline-container-orgf01372f" class="outline-2">
-<h2 id="orgf01372f">其他实用命令</h2>
-<div class="outline-text-2" id="text-orgf01372f">
+<div id="outline-container-org28c693a" class="outline-2">
+<h2 id="org28c693a">导航与跳转</h2>
+<div class="outline-text-2" id="text-org28c693a">
+<p>
+这些命令用于在代码或文件中快速导航。
+</p>
+
 <ul class="org-ul">
-<li><code>:h &lt;topic&gt;</code> : 打开 Emacs 或 Evil 的帮助（例如 <code>:h Evil-mode</code> ）。</li>
-<li><code>:undo</code> : 撤销上一次操作。</li>
-<li><code>:redo</code> : 重做已撤销的操作。</li>
-<li><code>:reg</code> : 显示寄存器内容（复制/粘贴历史）。</li>
-<li><code>:sh</code> : 打开一个 shell 终端（依赖 Emacs 配置）。</li>
+<li><code>go</code> / <code>goto</code> : 跳转到指定字符位置。</li>
+<li><code>cn</code> / <code>cnext</code> : 跳转到下一个错误。</li>
+<li><code>cp</code> / <code>cprevious</code> : 跳转到上一个错误。</li>
+<li><code>cfirst</code> / <code>cr</code> : 跳转到第一个错误。</li>
+<li><code>cc</code> : 跳转到当前错误。</li>
+<li><code>marks</code> : 显示标记列表。</li>
+<li><code>mark</code> / <code>ma</code> : 设置标记。</li>
+<li><code>delmarks</code> / <code>delm</code> : 删除标记。</li>
+<li><code>jumps</code> / <code>jump</code> : 显示跳转列表。</li>
+<li><code>line</code> / <code>li</code> : 快速比较行差异。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org16c310d" class="outline-2">
+<h2 id="org16c310d">版本控制与 Git</h2>
+<div class="outline-text-2" id="text-org16c310d">
+<p>
+这些命令与版本控制系统（如 Git）相关。
+</p>
+
+<ul class="org-ul">
+<li><code>git</code> : 打开 Magit 状态窗口。</li>
+<li><code>gblame</code> : 显示当前文件的 Git 责备信息。</li>
+<li><code>gstage</code> : 暂存当前文件或更改。</li>
+<li><code>gunstage</code> : 取消暂存当前文件或更改。</li>
+<li><code>grevert</code> : 撤销当前块的更改。</li>
+<li><code>gbrowse</code> : 浏览远程仓库的当前文件。</li>
+<li><code>gissues</code> : 浏览仓库的 Issues。</li>
+<li><code>gist</code> : 发送代码片段到 Gist。</li>
+<li><code>gistl</code> : 列出 Gist。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org1b0227f" class="outline-2">
+<h2 id="org1b0227f">调试与编译</h2>
+<div class="outline-text-2" id="text-org1b0227f">
+<p>
+这些命令用于代码的编译和调试。
+</p>
+
+<ul class="org-ul">
+<li><code>make</code> / <code>mk</code> : 运行 Make 命令。</li>
+<li><code>compile</code> / <code>com</code> : 编译项目。</li>
+<li><code>debug</code> : 启动调试器。</li>
+<li><code>errors</code> / <code>err</code> : 显示诊断信息（错误列表）。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org3bd665d" class="outline-2">
+<h2 id="org3bd665d">会话与工作区管理</h2>
+<div class="outline-text-2" id="text-org3bd665d">
+<p>
+这些命令用于管理会话和工作区。
+</p>
+
+<ul class="org-ul">
+<li><code>ssave</code> / <code>ss</code> : 快速保存当前会话。</li>
+<li><code>sload</code> / <code>sl</code> : 快速加载保存的会话。</li>
+<li><code>sclear</code> : 清除当前会话。</li>
+<li><code>kill</code> / <code>k</code> : 关闭所有埋藏的缓冲区。</li>
+<li><code>popup</code> / <code>pop</code> : 显示弹出缓冲区。</li>
+<li><code>last</code> / <code>la</code> : 恢复上一个弹出窗口。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org97fa65d" class="outline-2">
+<h2 id="org97fa65d">其他工具与功能</h2>
+<div class="outline-text-2" id="text-org97fa65d">
+<p>
+这些命令提供额外的工具和功能。
+</p>
+
+<ul class="org-ul">
+<li><code>help</code> / <code>h</code> : 显示帮助信息。</li>
+<li><code>shell</code> / <code>sh</code> : 运行 Eshell。</li>
+<li><code>repl</code> : 启动 REPL。</li>
+<li><code>http</code> : 启动 HTTP 服务器。</li>
+<li><code>dash</code> : 使用 Dash 查找文档。</li>
+<li><code>lookup</code> / <code>lo</code> : 在线查找信息。</li>
+<li><code>messages</code> : 查看消息缓冲区。</li>
+<li><code>pwd</code> : 显示当前工作目录。</li>
+<li><code>cd</code> : 更改工作目录。</li>
+<li><code>rm</code> : 删除当前文件。</li>
+<li><code>mv</code> : 移动当前文件。</li>
+<li><code>cp</code> : 复制当前文件。</li>
+<li><code>pad</code> : 打开临时缓冲区。</li>
+<li><code>iedit</code> : 使用 Evil 多重编辑。</li>
+<li><code>mc</code> : 使用 Evil 多光标。</li>
+<li><code>dehtml</code> : 解码 HTML 实体。</li>
+<li><code>enhtml</code> : 编码 HTML 实体。</li>
+</ul>
+</div>
+</div>
+
+<div id="outline-container-org7c9401f" class="outline-2">
+<h2 id="org7c9401f">退出与关闭</h2>
+<div class="outline-text-2" id="text-org7c9401f">
+<p>
+这些命令用于退出或关闭 Emacs。
+</p>
+
+<ul class="org-ul">
+<li><code>q</code> / <code>quit</code> : 退出当前窗口或 Emacs。</li>
+<li><code>qa</code> / <code>qall</code> : 退出所有窗口。</li>
+<li><code>cq</code> / <code>cquit</code> : 以错误代码退出。</li>
+<li><code>x</code> / <code>xit</code> : 保存并退出当前窗口。</li>
+<li><code>wq</code> : 保存并关闭当前窗口。</li>
+<li><code>wqa</code> / <code>wqall</code> : 保存并退出所有窗口。</li>
 </ul>
 </div>
 </div>
