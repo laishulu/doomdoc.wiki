@@ -1,13 +1,13 @@
 
 # Table of Contents
 
--   [必知快捷键：](#org80bbe6d)
+-   [必知快捷键：](#org8497a98)
 
 Org-roam 是一个基于卡片式方法（Zettelkasten method）的笔记系统，将笔记作为相互连
 接的“卡片”（节点），形成知识网络。它使用 [Org](org.md) 文件格式。
 
 
-<a id="org80bbe6d"></a>
+<a id="org8497a98"></a>
 
 # 必知快捷键：
 

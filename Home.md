@@ -24,7 +24,7 @@ This wiki contains documentation for using laishulu/doom for note-taking.
 - [evil_surround](evil_surround)
 - [evil_text_object](evil_text_object)
 - [evil_text_range](evil_text_range)
-- [example](example)
 - [org](org)
+- [org_example](org_example)
 - [org_noter](org_noter)
 - [org_roam](org_roam)

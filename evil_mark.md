@@ -1,15 +1,15 @@
 
 # Table of Contents
 
--   [1. Mark 概述](#orge6aeaa2)
--   [2. Mark 的类型](#org49a2088)
--   [3. 常用命令](#org9ffd750)
--   [4. 实际用途](#orgc972711)
--   [5. 注意事项](#orgbfceef3)
+-   [1. Mark 概述](#org8a615eb)
+-   [2. Mark 的类型](#orgce8adce)
+-   [3. 常用命令](#org049ba2b)
+-   [4. 实际用途](#org8fca167)
+-   [5. 注意事项](#org729765f)
 
 
 
-<a id="orge6aeaa2"></a>
+<a id="org8a615eb"></a>
 
 # 1. Mark 概述
 
@@ -17,7 +17,7 @@
 每个 **mark** 由一个标识符（通常是字母）表示，可以在编辑过程中保存和调用。
 
 
-<a id="org49a2088"></a>
+<a id="orgce8adce"></a>
 
 # 2. Mark 的类型
 
@@ -31,7 +31,7 @@
     -   `^` ：上次插入模式离开时的位置。
 
 
-<a id="org9ffd750"></a>
+<a id="org049ba2b"></a>
 
 # 3. 常用命令
 
@@ -43,7 +43,7 @@
 -   删除标记： `:delmarks a` 删除标记 `a` ，或 `:delmarks!` 删除所有小写标记。
 
 
-<a id="orgc972711"></a>
+<a id="org8fca167"></a>
 
 # 4. 实际用途
 
@@ -52,7 +52,7 @@
 -   临时定位：结合 `''` 或 `'.` 快速返回上次编辑点。
 
 
-<a id="orgbfceef3"></a>
+<a id="org729765f"></a>
 
 # 5. 注意事项
 

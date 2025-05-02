@@ -1,20 +1,20 @@
 
 # Table of Contents
 
--   [必须确认的配置](#orgc84bf89)
-    -   [*edit.el* 文件中的输入法 ID](#orgff41602)
-    -   [*Evil.el* 文件中的拼音搜索码表](#org9baf914)
--   [中文编辑](#orgb142808)
--   [中文搜索](#orgdafa4ff)
+-   [必须确认的配置](#orgf56d299)
+    -   [*edit.el* 文件中的输入法 ID](#org3a0e067)
+    -   [*Evil.el* 文件中的拼音搜索码表](#org4a173ef)
+-   [中文编辑](#org8e1184c)
+-   [中文搜索](#org9c65fb1)
 
 
 
-<a id="orgc84bf89"></a>
+<a id="orgf56d299"></a>
 
 # 必须确认的配置
 
 
-<a id="orgff41602"></a>
+<a id="org3a0e067"></a>
 
 ## *edit.el* 文件中的输入法 ID
 
@@ -27,7 +27,7 @@
 在终端里，切换到相应的输入法，运行 *macism* 即可得到输入法的 *id* 。
 
 
-<a id="org9baf914"></a>
+<a id="org4a173ef"></a>
 
 ## *Evil.el* 文件中的拼音搜索码表
 
@@ -37,7 +37,7 @@
     如果用的是全拼，删掉这行配置，使用默认值即可。
 
 
-<a id="orgb142808"></a>
+<a id="org8e1184c"></a>
 
 # 中文编辑
 
@@ -50,7 +50,7 @@
         -   光标移出临时区
 
 
-<a id="orgdafa4ff"></a>
+<a id="org9c65fb1"></a>
 
 # 中文搜索
 

@@ -1,13 +1,13 @@
 
 # Table of Contents
 
--   [录制宏](#org59fbcf0)
--   [播放宏](#orgf5f53e0)
+-   [录制宏](#orge4c3331)
+-   [播放宏](#orgc7ab33f)
 
 在 [Emacs Evil](evil.md) 中，macro（宏）允许用户录制一系列按键操作并重复执行这些操作。
 
 
-<a id="org59fbcf0"></a>
+<a id="orge4c3331"></a>
 
 # 录制宏
 
@@ -16,7 +16,7 @@
 3.  `q` ：结束宏录制。
 
 
-<a id="orgf5f53e0"></a>
+<a id="orgc7ab33f"></a>
 
 # 播放宏
 

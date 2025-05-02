@@ -1,20 +1,20 @@
 
 # Table of Contents
 
--   [必会快捷键](#org99941f6)
--   [插图和附件](#orgd4f5d4f)
-    -   [来源](#org400b4a4)
-    -   [插入方式](#org6b70cda)
-    -   [预览](#orgec170dc)
-    -   [文件保存位置](#org2be226b)
--   [自动补全](#org7253133)
+-   [必会快捷键](#org1a27050)
+-   [插图和附件](#orgfe9e539)
+    -   [来源](#org92e6112)
+    -   [插入方式](#orgb827369)
+    -   [预览](#orgd5867b4)
+    -   [文件保存位置](#org91d7d16)
+-   [自动补全](#orgfc58949)
 
 **Org 格式** ：一种结构化的笔记标记格式，类似 Markdown，但功能更强大，是 [Emacs](emacs.md) 的主
- 导文档格式。在使用 [Org-roam](org_roam.md) 和 [Org-noter](org_noter.md) 时，文件格式都是 Org （见：[示例文件](example.md)）。
+ 导文档格式。在使用 [Org-roam](org_roam.md) 和 [Org-noter](org_noter.md) 时，文件格式都是 Org （见：[示例文件](org_example.md)）。
  下文是 [Doom Emacs](doom_emacs.md) 下的高效编辑方式。
 
 
-<a id="org99941f6"></a>
+<a id="org1a27050"></a>
 
 # 必会快捷键
 
@@ -29,12 +29,12 @@
 -   `SPC m` ： Org-mode 这个 [major mode](emacs_mode.md) 所定义的特有命令。
 
 
-<a id="orgd4f5d4f"></a>
+<a id="orgfe9e539"></a>
 
 # 插图和附件
 
 
-<a id="org400b4a4"></a>
+<a id="org92e6112"></a>
 
 ## 来源
 
@@ -43,7 +43,7 @@
 -   在文件管理器（比如 MacOS 的 Finder ）中拷贝文件。
 
 
-<a id="org6b70cda"></a>
+<a id="orgb827369"></a>
 
 ## 插入方式
 
@@ -51,21 +51,21 @@
 -   在 insert 模式下，按 `C-s-v` , MacOS 上即（ `Control-Command-v` ），从剪贴板插入。
 
 
-<a id="orgec170dc"></a>
+<a id="orgd5867b4"></a>
 
 ## 预览
 
 -   在插入的图片附件上，按 `ENTER` 切换显示。
 
 
-<a id="org2be226b"></a>
+<a id="org91d7d16"></a>
 
 ## 文件保存位置
 
 `./.attach/id1/id2` ，其中 `id1`  是 Org 文件的 ID 的前两位， `id2` 是 ID 的其余部分。
 
 
-<a id="org7253133"></a>
+<a id="orgfc58949"></a>
 
 # 自动补全
 

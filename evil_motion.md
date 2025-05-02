@@ -1,26 +1,26 @@
 
 # Table of Contents
 
--   [字符移动](#org41d6130)
--   [单词移动](#org1ebb297)
--   [行内移动](#org12eaa9a)
--   [行间移动](#orgd76d4f5)
--   [搜索移动](#org9a5e41c)
--   [语法移动](#orgb3ad86d)
--   [屏幕滚动](#org2e67e54)
--   [标记移动](#orgf5b9a52)
+-   [字符移动](#orgcbb4154)
+-   [单词移动](#org4225a1e)
+-   [行内移动](#org4a2f31c)
+-   [行间移动](#org8cd28ef)
+-   [搜索移动](#org0833b95)
+-   [语法移动](#org09f239a)
+-   [屏幕滚动](#org1fb5285)
+-   [标记移动](#orgeb06032)
 
 Motion 用于快速移动光标，以作为 [operator](evil_operator.md) 的参数，类别如下：
 
 
-<a id="org41d6130"></a>
+<a id="orgcbb4154"></a>
 
 # 字符移动
 
 -   `h/j/k/l`: 向（左/下/上/右）移动一个字符。
 
 
-<a id="org1ebb297"></a>
+<a id="org4225a1e"></a>
 
 # 单词移动
 
@@ -30,27 +30,27 @@ Motion 用于快速移动光标，以作为 [operator](evil_operator.md) 的参�
 -   `B`, `E`, `W`: 同上，但忽略标点（以空格为界）。
 
 
-<a id="org12eaa9a"></a>
+<a id="org4a2f31c"></a>
 
 # 行内移动
 
 -   `0`: 移动到行首（第一个非空白字符之前）。
 -   `^`: 移动到行首的第一个非空白字符。
 -   `$`: 移动到行尾。
--   `g_`: 移动到行尾的最后一个非空白字符，为 [ `g` 扩展命令集](#orgb3ad86d) 中的一种。
+-   `g_`: 移动到行尾的最后一个非空白字符，为 [ `g` 扩展命令集](#org09f239a) 中的一种。
 
 
-<a id="orgd76d4f5"></a>
+<a id="org8cd28ef"></a>
 
 # 行间移动
 
--   `gg`: 跳转到文件第一行，为 [ `g` 扩展命令集](#orgb3ad86d) 中的一种。
+-   `gg`: 跳转到文件第一行，为 [ `g` 扩展命令集](#org09f239a) 中的一种。
 -   `G`: 跳转到文件最后一行。
 -   `{n}G`: 跳转到第 n 行（如 `5G` ）。
 -   `H/M/L`: 移动到屏幕（顶部/中部/底部）。
 
 
-<a id="org9a5e41c"></a>
+<a id="org0833b95"></a>
 
 # 搜索移动
 
@@ -59,7 +59,7 @@ Motion 用于快速移动光标，以作为 [operator](evil_operator.md) 的参�
 -   `f/F/t/T`: 行内搜索移动，见 [snipe](evil_snipe.md) 。
 
 
-<a id="orgb3ad86d"></a>
+<a id="org09f239a"></a>
 
 # 语法移动
 
@@ -70,7 +70,7 @@ Motion 用于快速移动光标，以作为 [operator](evil_operator.md) 的参�
 示例： `[{` : 跳转到上一个未闭合的 {; `]}`: 跳转到下一个未闭合的 }
 
 
-<a id="org2e67e54"></a>
+<a id="org1fb5285"></a>
 
 # 屏幕滚动
 
@@ -79,7 +79,7 @@ Motion 用于快速移动光标，以作为 [operator](evil_operator.md) 的参�
 -   `zz/t/b`: 将当前行置于屏幕（中央/顶部/底部）。
 
 
-<a id="orgf5b9a52"></a>
+<a id="orgeb06032"></a>
 
 # 标记移动
 

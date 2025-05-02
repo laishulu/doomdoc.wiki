@@ -1,23 +1,23 @@
 
 # Table of Contents
 
--   [Normal mode 中](#orgaa0770a)
-    -   [添加 surround](#org18a1cee)
-    -   [修改 surround](#org6b59639)
-    -   [删除 surround](#orgeaba674)
--   [Visual mode 中](#org01cd801)
--   [重复操作](#orga8fb25c)
--   [分行模式](#org1cac992)
+-   [Normal mode 中](#orgd3364d9)
+    -   [添加 surround](#org2debc12)
+    -   [修改 surround](#org39739c3)
+    -   [删除 surround](#org547afd4)
+-   [Visual mode 中](#org3fe6f1e)
+-   [重复操作](#org049c874)
+-   [分行模式](#orgbef6972)
 
 快速操作 [text range](evil_text_range.md) 周围的字符（如括号、引号、标签等）
 
 
-<a id="orgaa0770a"></a>
+<a id="orgd3364d9"></a>
 
 # Normal mode 中
 
 
-<a id="org18a1cee"></a>
+<a id="org2debc12"></a>
 
 ## 添加 surround
 
@@ -26,7 +26,7 @@
 -   示例：输入 `ysiw"` ：将光标所在单词（如 `word` ）变为 `"word"` 。
 
 
-<a id="org6b59639"></a>
+<a id="org39739c3"></a>
 
 ## 修改 surround
 
@@ -36,7 +36,7 @@
 -   说明： `cs` 命令会查找距离最近的 surround 对。
 
 
-<a id="orgeaba674"></a>
+<a id="org547afd4"></a>
 
 ## 删除 surround
 
@@ -45,7 +45,7 @@
 -   说明： `ds` 命令会查找距离最近的 surround 对。
 
 
-<a id="org01cd801"></a>
+<a id="org3fe6f1e"></a>
 
 # Visual mode 中
 
@@ -54,7 +54,7 @@
     -   选中 `word~，输入 ~S"~，结果为 ~"word"`
 
 
-<a id="orga8fb25c"></a>
+<a id="org049c874"></a>
 
 # 重复操作
 
@@ -62,7 +62,7 @@
 加引号。
 
 
-<a id="org1cac992"></a>
+<a id="orgbef6972"></a>
 
 # 分行模式
 

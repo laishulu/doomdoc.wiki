@@ -1,13 +1,13 @@
 
 # Table of Contents
 
--   [常见 operator](#orga3b07a5)
--   [补充用法](#org2c8fee4)
+-   [常见 operator](#org89fed4b)
+-   [补充用法](#orgbba9b5b)
 
 用户输入一个 **操作符（ operator ）** 后，再指定一个 **文本范围（text range）** 。
 
 
-<a id="orga3b07a5"></a>
+<a id="org89fed4b"></a>
 
 # 常见 operator
 
@@ -26,7 +26,7 @@
 -   `dw` ：删除当前位置到词尾，其中 `w` 为 motion 。
 
 
-<a id="org2c8fee4"></a>
+<a id="orgbba9b5b"></a>
 
 # 补充用法
 

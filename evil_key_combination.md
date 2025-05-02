@@ -1,16 +1,16 @@
 
 # Table of Contents
 
--   [Insert mode / Ex mode （ `:` 命令行）](#org522af63)
--   [Insert mode](#orgc21e19a)
--   [Ex mode （ `:` 命令行）](#org02361b0)
--   [Visual / Normal mode](#org525f7ca)
--   [Global mode](#org6ab634e)
+-   [Insert mode / Ex mode （ `:` 命令行）](#org3505b56)
+-   [Insert mode](#org548754b)
+-   [Ex mode （ `:` 命令行）](#orga3920b7)
+-   [Visual / Normal mode](#orgef089f5)
+-   [Global mode](#orgd985f31)
 
 Evil 组合键列表：
 
 
-<a id="org522af63"></a>
+<a id="org3505b56"></a>
 
 # Insert mode / Ex mode （ `:` 命令行）
 
@@ -23,7 +23,7 @@ Evil 组合键列表：
 -   `C-a/e` : 移动到（行首/行尾）
 
 
-<a id="orgc21e19a"></a>
+<a id="org548754b"></a>
 
 # Insert mode
 
@@ -31,7 +31,7 @@ Evil 组合键列表：
 -   `C-o` : 临时进入 `normal` 模式执行单个命令
 
 
-<a id="org02361b0"></a>
+<a id="orga3920b7"></a>
 
 # Ex mode （ `:` 命令行）
 
@@ -39,7 +39,7 @@ Evil 组合键列表：
 -   `C-o` : 在下面插入新行，但光标在 buffer 中位置不变
 
 
-<a id="org525f7ca"></a>
+<a id="orgef089f5"></a>
 
 # Visual / Normal mode
 
@@ -52,7 +52,7 @@ Evil 组合键列表：
 -   `C-w` : 窗口相关快捷键入口
 
 
-<a id="org6ab634e"></a>
+<a id="orgd985f31"></a>
 
 # Global mode
 

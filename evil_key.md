@@ -1,12 +1,12 @@
 
 # Table of Contents
 
--   [字母命令](#orgd090f38)
--   [符号命令](#orgad692a1)
+-   [字母命令](#org15e9eb1)
+-   [符号命令](#orgde25615)
 
 
 
-<a id="orgd090f38"></a>
+<a id="org15e9eb1"></a>
 
 # 字母命令
 
@@ -67,7 +67,7 @@
 -   `Z` : 与 `Q` 或 `ZZ` 相关，需上下文（如 `ZZ` 保存并退出）
 
 
-<a id="orgad692a1"></a>
+<a id="orgde25615"></a>
 
 # 符号命令
 

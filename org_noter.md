@@ -1,27 +1,27 @@
 
 # Table of Contents
 
--   [两种打开 session 的方式](#org2cfdb8a)
-    -   [Org -> PDF](#orgca2856d)
-    -   [PDF -> Org](#org2dd1206)
--   [关闭 session](#orgcc332c1)
--   [推荐的工作流](#org5758ef9)
--   [操作使用](#orgaf47eb8)
-    -   [创建笔记](#orgde9b0ac)
-    -   [同步](#org8aa2311)
-    -   [其他](#orge5dbf6d)
+-   [两种打开 session 的方式](#org7ee4590)
+    -   [Org -> PDF](#orgb5dde17)
+    -   [PDF -> Org](#org61edb42)
+-   [关闭 session](#org2d0843f)
+-   [推荐的工作流](#org88dacca)
+-   [操作使用](#org3e26a91)
+    -   [创建笔记](#org480a336)
+    -   [同步](#org33dc9d0)
+    -   [其他](#org283af2b)
 
 Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 epub 等文档）和笔记
 （ note, [Org](org.md) 格式 ）关联的功能，使得他们之间可以同步和交互。打开 doc 和 note ，
 并关联起来，叫做 session 。
 
 
-<a id="org2cfdb8a"></a>
+<a id="org7ee4590"></a>
 
 # 两种打开 session 的方式
 
 
-<a id="orgca2856d"></a>
+<a id="orgb5dde17"></a>
 
 ## Org -> PDF
 
@@ -29,7 +29,7 @@ Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 e
 之后关联信息会记录到 Org 中，以后就不需要指定了。
 
 
-<a id="org2dd1206"></a>
+<a id="org61edb42"></a>
 
 ## PDF -> Org
 
@@ -37,14 +37,14 @@ Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 e
 建并记录关联信息。
 
 
-<a id="orgcc332c1"></a>
+<a id="org2d0843f"></a>
 
 # 关闭 session
 
 在 PDF 中，按 `q` ，关闭 session 。
 
 
-<a id="org5758ef9"></a>
+<a id="org88dacca"></a>
 
 # 推荐的工作流
 
@@ -52,12 +52,12 @@ Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 e
 **PDF -> Org** 创建笔记就行了。这种方式的好处是 Org 可以和其他 roam 笔记互相引用。
 
 
-<a id="orgaf47eb8"></a>
+<a id="org3e26a91"></a>
 
 # 操作使用
 
 
-<a id="orgde9b0ac"></a>
+<a id="org480a336"></a>
 
 ## 创建笔记
 
@@ -68,7 +68,7 @@ Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 e
         -   如果文本比较长，则会在笔记内容里创建对该文本的引用。
 
 
-<a id="org8aa2311"></a>
+<a id="org33dc9d0"></a>
 
 ## 同步
 
@@ -76,7 +76,7 @@ Org-noter 提供了将文档（ doc, 这里以 PDF 举例，实际上也支持 e
 -   在 Org 里，按 `SPC e` ，PDF 会自动定位到对应的位置。
 
 
-<a id="orge5dbf6d"></a>
+<a id="org283af2b"></a>
 
 ## 其他
 
